@@ -11,15 +11,15 @@ from google.genai import types
 def haal_cbs_2025_op():
     url = "https://datasets.cbs.nl/odata/v1/CBS/86141NED/Observations"
     params = {
-        "$filter": "Bestedingscategorieen eq 'T001112' and (Measure eq 'M000215' or Measure eq 'M000216' or Measure eq 'M000241' or Measure eq 'M000242' or Measure eq 'M000238' or Measure eq 'M000239')",
-        "$select": "Perioden,Measure,Value"
+        "\$filter": "Bestedingscategorieen eq 'T001112' and (Measure eq 'M000215' or Measure eq 'M000216' or Measure eq 'M000241' or Measure eq 'M000242' or Measure eq 'M000238' or Measure eq 'M000239')",
+        "\$select": "Perioden,Measure,Value"
     }
     resp = requests.get(url, params=params, timeout=30)
     resp.raise_for_status()
     data = resp.json().get("value", [])
 
     if not data:
-        test_resp = requests.get(url, params={"$top": 5}, timeout=30)
+        test_resp = requests.get(url, params={"\$top": 5}, timeout=30)
         raise ValueError(
             f"Geen data ontvangen van CBS 86141NED met huidige filter. "
             f"Voorbeeld van API-structuur: {test_resp.json().get('value', [])[:1]}"
@@ -72,8 +72,8 @@ def haal_cbs_2015_op():
     filter_codes = " or ".join([f"Measure eq '{k}'" for k in code_map.keys()])
     obs_url = "https://datasets.cbs.nl/odata/v1/CBS/83131NED/Observations"
     params = {
-        "$filter": f"Bestedingscategorieen eq 'T001112' and ({filter_codes})",
-        "$select": "Perioden,Measure,Value"
+        "\$filter": f"Bestedingscategorieen eq 'T001112' and ({filter_codes})",
+        "\$select": "Perioden,Measure,Value"
     }
     resp = requests.get(obs_url, params=params, timeout=30)
     resp.raise_for_status()
@@ -161,4 +161,109 @@ def genereer_voorspelling():
     cpb_val = macro["cpb_inflatie_pct"]
     rabo_val = macro["rabobank_inflatie_pct"]
 
-    cbs_recent_jj = float(geldig_2025["cpi_jj"].dropna().tail
+    cbs_recent_jj = float(geldig_2025["cpi_jj"].dropna().tail(3).mean()) if not geldig_2025["cpi_jj"].dropna().empty else (cpb_val + rabo_val) / 2.0
+
+    bronnen_lijst = [cpb_val, rabo_val, cbs_recent_jj]
+    doel_jaarinflatie_verw = (0.4 * cpb_val) + (0.4 * rabo_val) + (0.2 * cbs_recent_jj)
+    doel_jaarinflatie_min = min(bronnen_lijst)
+    doel_jaarinflatie_max = max(bronnen_lijst)
+
+    verschil = abs(cpb_val - rabo_val)
+    consensus_pct = max(0.0, min(100.0, round(100.0 - (verschil * 25.0), 1)))
+
+    som_seizoen = sum(seizoen.get(m, 0.2) for m in range(1, 13))
+    correctie_verw = (doel_jaarinflatie_verw - som_seizoen) / 12.0
+    correctie_min = (doel_jaarinflatie_min - som_seizoen) / 12.0
+    correctie_max = (doel_jaarinflatie_max - som_seizoen) / 12.0
+
+    actuele_voorspelling = []
+    laatste_datum = pd.to_datetime(laatste_maand + "-01")
+    huidige_cpi = laatste_cpi
+    huidige_cpia = laatste_cpia
+
+    for i in range(1, 13):
+        doel_datum = laatste_datum + pd.DateOffset(months=i)
+        m_str = doel_datum.strftime("%Y-%m")
+        m_num = doel_datum.month
+
+        m_groei_verw = (seizoen.get(m_num, 0.2) + correctie_verw) / 100.0
+        m_groei_min = (seizoen.get(m_num, 0.2) + correctie_min) / 100.0
+        m_groei_max = (seizoen.get(m_num, 0.2) + correctie_max) / 100.0
+
+        huidige_cpi = huidige_cpi * (1 + m_groei_verw)
+        cpi_min = huidige_cpi * (1 + (m_groei_min - m_groei_verw))
+        cpi_max = huidige_cpi * (1 + (m_groei_max - m_groei_verw))
+
+        cpia_groei_verw = m_groei_verw - (cpia_verschil_trend / 100.0)
+        huidige_cpia = huidige_cpia * (1 + cpia_groei_verw)
+        cpia_min = huidige_cpia * (1 + (m_groei_min - m_groei_verw))
+        cpia_max = huidige_cpia * (1 + (m_groei_max - m_groei_verw))
+
+        actuele_voorspelling.append({
+            "maand": m_str,
+            "cpi_verwacht": round(huidige_cpi, 2),
+            "cpi_ondergrens": round(cpi_min, 2),
+            "cpi_bovengrens": round(cpi_max, 2),
+            "cpia_verwacht": round(huidige_cpia, 2),
+            "cpia_ondergrens": round(cpia_min, 2),
+            "cpia_bovengrens": round(cpia_max, 2),
+            "consensus_percentage": consensus_pct
+        })
+
+    output_pad = "voorspelling.json"
+    if os.path.exists(output_pad):
+        with open(output_pad, "r", encoding="utf-8") as f:
+            bestaande_data = json.load(f)
+    else:
+        bestaande_data = {"archief": []}
+
+    peildatum = datetime.now().strftime("%Y-%m-%d")
+
+    archief = [item for item in bestaande_data.get("archief", []) if item.get("peildatum") != peildatum]
+    archief.append({
+        "peildatum": peildatum,
+        "bronnen": macro,
+        "consensus_percentage": consensus_pct,
+        "voorspelling": actuele_voorspelling
+    })
+
+    werkelijk_map = df_2025.set_index("maand")[["cpi", "cpia"]].to_dict("index")
+    for snap in archief:
+        for v in snap["voorspelling"]:
+            w = werkelijk_map.get(v["maand"])
+            v["cpi_werkelijk"] = round(w["cpi"], 2) if w and pd.notna(w["cpi"]) else None
+            v["cpia_werkelijk"] = round(w["cpia"], 2) if w and pd.notna(w["cpia"]) else None
+
+    # Werkelijke CBS-cijfers vanaf november 2024 exporteren voor Excel (mutaties als decimaal/percentage)
+    werkelijke_cbs = []
+    df_vanaf = df_2025[df_2025["maand"] >= "2024-11"].dropna(how="all", subset=["cpi", "cpia"]).sort_values("maand")
+    for _, rij in df_vanaf.iterrows():
+        werkelijke_cbs.append({
+            "maand": str(rij["maand"]),
+            "cpi": round(float(rij["cpi"]), 2) if pd.notna(rij["cpi"]) else None,
+            "cpia": round(float(rij["cpia"]), 2) if pd.notna(rij["cpia"]) else None,
+            "cpi_mm": round(float(rij["cpi_mm"]) / 100.0, 6) if pd.notna(rij["cpi_mm"]) else None,
+            "cpia_mm": round(float(rij["cpia_mm"]) / 100.0, 6) if pd.notna(rij["cpia_mm"]) else None,
+            "cpi_jj": round(float(rij["cpi_jj"]) / 100.0, 6) if pd.notna(rij["cpi_jj"]) else None,
+            "cpia_jj": round(float(rij["cpia_jj"]) / 100.0, 6) if pd.notna(rij["cpia_jj"]) else None,
+        })
+
+    eindresultaat = {
+        "laatst_bijgewerkt": peildatum,
+        "laatst_bekende_cbs_maand": laatste_maand,
+        "bronnen_info": macro,
+        "consensus_percentage": consensus_pct,
+        "werkelijke_cbs": werkelijke_cbs,
+        "actuele_voorspelling": actuele_voorspelling,
+        "archief": archief[-24:]
+    }
+
+    with open(output_pad, "w", encoding="utf-8") as f:
+        json.dump(eindresultaat, f, indent=2, ensure_ascii=False)
+
+    print("Voorspelling succesvol opgeslagen in voorspelling.json!")
+
+
+if __name__ == "__main__":
+    genereer_voorspelling()
+    
