@@ -89,3 +89,85 @@ Geef het antwoord UITSLUITEND als een geldig JSON-object zonder markdown-opmaak,
 "rabobank_inflatie_pct": 2.7,
 "toelichting": "Korte samenvatting van de gebruikte CPB en Rabobank ramingen en publicatiedatum."
 }}
+
+    # 7. Voorspel 12 maanden vooruit vanaf de laatst bekende maand
+    actuele_voorspelling = []
+    laatste_datum = pd.to_datetime(laatste_maand + "-01")
+    huidige_cpi = laatste_cpi
+    huidige_cpia = laatste_cpia
+
+    for i in range(1, 13):
+        doel_datum = laatste_datum + pd.DateOffset(months=i)
+        m_str = doel_datum.strftime("%Y-%m")
+        m_num = doel_datum.month
+
+        # Verwachte maandmutatie (seizoenspatroon + correctie naar macro-anker)
+        m_groei_verw = (seizoen.get(m_num, 0.2) + correctie_verw) / 100.0
+        m_groei_min = (seizoen.get(m_num, 0.2) + correctie_min) / 100.0
+        m_groei_max = (seizoen.get(m_num, 0.2) + correctie_max) / 100.0
+
+        huidige_cpi = huidige_cpi * (1 + m_groei_verw)
+        cpi_min = huidige_cpi * (1 + (m_groei_min - m_groei_verw))
+        cpi_max = huidige_cpi * (1 + (m_groei_max - m_groei_verw))
+
+        # CPI-A volgt de groei van CPI minus het historische belastingverschil
+        cpia_groei_verw = m_groei_verw - (cpia_verschil_trend / 100.0)
+        huidige_cpia = huidige_cpia * (1 + cpia_groei_verw)
+        cpia_min = huidige_cpia * (1 + (m_groei_min - m_groei_verw))
+        cpia_max = huidige_cpia * (1 + (m_groei_max - m_groei_verw))
+
+        actuele_voorspelling.append({
+            "maand": m_str,
+            "cpi_verwacht": round(huidige_cpi, 2),
+            "cpi_ondergrens": round(cpi_min, 2),
+            "cpi_bovengrens": round(cpi_max, 2),
+            "cpia_verwacht": round(huidige_cpia, 2),
+            "cpia_ondergrens": round(cpia_min, 2),
+            "cpia_bovengrens": round(cpia_max, 2),
+            "consensus_percentage": consensus_pct
+        })
+
+    # 8. Bestaand archief inladen (indien aanwezig) voor backtesting
+    output_pad = "voorspelling.json"
+    if os.path.exists(output_pad):
+        with open(output_pad, "r", encoding="utf-8") as f:
+            bestaande_data = json.load(f)
+    else:
+        bestaande_data = {"archief": []}
+
+    peildatum = datetime.now().strftime("%Y-%m-%d")
+    
+    # Voeg nieuwe snapshot toe aan archief (voorkom dubbele op dezelfde dag)
+    archief = [item for item in bestaande_data.get("archief", []) if item.get("peildatum") != peildatum]
+    archief.append({
+        "peildatum": peildatum,
+        "bronnen": macro,
+        "consensus_percentage": consensus_pct,
+        "voorspelling": actuele_voorspelling
+    })
+
+    # Koppel werkelijke CBS-cijfers aan eerdere voorspellingen in het archief
+    werkelijk_map = df_2025.set_index("maand")[["cpi", "cpia"]].to_dict("index")
+    for snap in archief:
+        for v in snap["voorspelling"]:
+            w = werkelijk_map.get(v["maand"])
+            v["cpi_werkelijk"] = round(w["cpi"], 2) if w and pd.notna(w["cpi"]) else None
+            v["cpia_werkelijk"] = round(w["cpia"], 2) if w and pd.notna(w["cpia"]) else None
+
+    # 9. Alles opslaan in voorspelling.json
+    eindresultaat = {
+        "laatst_bijgewerkt": peildatum,
+        "laatst_bekende_cbs_maand": laatste_maand,
+        "bronnen_info": macro,
+        "consensus_percentage": consensus_pct,
+        "actuele_voorspelling": actuele_voorspelling,
+        "archief": archief[-24:] # Bewaar de laatste 24 snapshots
+    }
+
+    with open(output_pad, "w", encoding="utf-8") as f:
+        json.dump(eindresultaat, f, indent=2, ensure_ascii=False)
+
+    print("Voorspelling succesvol opgeslagen in voorspelling.json!")
+
+if __name__ == "__main__":
+    genereer_voorspelling()
