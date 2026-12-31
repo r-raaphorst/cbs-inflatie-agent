@@ -2,7 +2,7 @@ name: CBS Inflatie Agent
 
 on:
   schedule:
-    - cron: '0 6 * * 1' # Draait elke maandagochtend om 07:00 Nederlandse tijd
+    - cron: '0 6 * * *' # Draait elke ochtend om 07:00 Nederlandse tijd (winter) / 08:00 (zomer)
   workflow_dispatch:    # Zorgt dat je hem ook zelf direct kunt starten
 
 permissions:
