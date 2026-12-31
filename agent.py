@@ -10,7 +10,7 @@ from google.genai import types
 def haal_cbs_2025_op():
     url = "https://datasets.cbs.nl/odata/v1/CBS/86141NED/Observations"
     params = {
-        "$filter": "Bestedingscategorieen eq '000000' and (Measure eq 'M000215' or Measure eq 'M000216' or Measure eq 'M000241' or Measure eq 'M000242' or Measure eq 'M000238' or Measure eq 'M000239')",
+        "$filter": "Bestedingscategorieen eq 'T001112' and (Measure eq 'M000215' or Measure eq 'M000216' or Measure eq 'M000241' or Measure eq 'M000242' or Measure eq 'M000238' or Measure eq 'M000239')",
         "$select": "Perioden,Measure,Value"
     }
     resp = requests.get(url, params=params, timeout=30)
@@ -68,7 +68,7 @@ def haal_cbs_2015_op():
     filter_codes = " or ".join([f"Measure eq '{k}'" for k in code_map.keys()])
     obs_url = "https://datasets.cbs.nl/odata/v1/CBS/83131NED/Observations"
     params = {
-        "$filter": f"Bestedingscategorieen eq '000000' and ({filter_codes})",
+        "$filter": f"Bestedingscategorieen eq 'T001112' and ({filter_codes})",
         "$select": "Perioden,Measure,Value"
     }
     resp = requests.get(obs_url, params=params, timeout=30)
