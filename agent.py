@@ -141,6 +141,59 @@ def haal_macro_ramingen_op():
             "toelichting": f"Fallback gebruikt door parse-fout ({str(e)}): {ruwe_tekst[:150]}"
         }
 
+def genereer_backtest(hist, geldig_2025, start_maand="2024-11"):
+    """Eenmalige 1-maand-vooruit backtest zonder data leakage."""
+    resultaat = []
+    doel_rijen = geldig_2025[geldig_2025["maand"] >= start_maand].sort_values("maand")
+
+    for _, doel in doel_rijen.iterrows():
+        m_str = str(doel["maand"])
+        m_num = int(m_str[5:7])
+
+        # Alleen historie vóór de doelmaand gebruiken
+        h_voor = hist[hist["maand"] < m_str].copy()
+        g_voor = geldig_2025[geldig_2025["maand"] < m_str].sort_values("maand")
+        if g_voor.empty or h_voor.empty:
+            continue
+
+        vorige = g_voor.iloc[-1]
+        vorige_cpi = float(vorige["cpi"])
+        vorige_cpia = float(vorige["cpia"])
+
+        # Seizoensgemiddelde voor deze maand op basis van data vóór m_str
+        seizoen_m = h_voor[h_voor["maand_num"] == m_num]["cpi_mm"].dropna()
+        gem_mm = float(seizoen_m.mean()) if not seizoen_m.empty else 0.2
+        std_mm = float(seizoen_m.std()) if len(seizoen_m) > 2 else 0.25
+
+        # Recente 3-maands trend bijsturing + 24-maands CPI vs CPI-A verschil
+        recent_jj = g_voor["cpi_jj"].dropna().tail(3)
+        doel_jj = float(recent_jj.mean()) if not recent_jj.empty else 2.5
+        seizoen_alle = h_voor.groupby("maand_num")["cpi_mm"].mean().to_dict()
+        som_seizoen = sum(seizoen_alle.get(m, 0.2) for m in range(1, 13))
+        correctie = (doel_jj - som_seizoen) / 12.0
+
+        recent_diff = h_voor.dropna(subset=["cpi_mm", "cpia_mm"]).tail(24)
+        cpia_trend = float((recent_diff["cpi_mm"] - recent_diff["cpia_mm"]).mean()) if not recent_diff.empty else 0.02
+
+        m_groei = (gem_mm + correctie) / 100.0
+        m_min = (gem_mm + correctie - std_mm) / 100.0
+        m_max = (gem_mm + correctie + std_mm) / 100.0
+
+        cpi_verw = vorige_cpi * (1 + m_groei)
+        cpia_verw = vorige_cpia * (1 + m_groei - (cpia_trend / 100.0))
+
+        resultaat.append({
+            "maand": m_str,
+            "cpi_verwacht": round(cpi_verw, 2),
+            "cpi_ondergrens": round(vorige_cpi * (1 + m_min), 2),
+            "cpi_bovengrens": round(vorige_cpi * (1 + m_max), 2),
+            "cpia_verwacht": round(cpia_verw, 2),
+            "cpia_ondergrens": round(vorige_cpia * (1 + m_min - (cpia_trend / 100.0)), 2),
+            "cpia_bovengrens": round(vorige_cpia * (1 + m_max - (cpia_trend / 100.0)), 2),
+            "consensus_percentage": 0.0
+        })
+
+    return resultaat
 
 def genereer_voorspelling():
     df_2025 = haal_cbs_2025_op()
@@ -256,6 +309,8 @@ def genereer_voorspelling():
             "cpia_jj": round(float(rij["cpia_jj"]) / 100.0, 6) if pd.notna(rij["cpia_jj"]) else None,
         })
 
+    backtest = genereer_backtest(hist, geldig_2025, start_maand="2024-11")
+    
     eindresultaat = {
         "laatst_bijgewerkt": peildatum,
         "laatst_bekende_cbs_maand": laatste_maand,
