@@ -317,6 +317,7 @@ def genereer_voorspelling():
         "bronnen_info": macro,
         "consensus_percentage": consensus_pct,
         "werkelijke_cbs": werkelijke_cbs,
+        "backtest": backtest,
         "actuele_voorspelling": actuele_voorspelling,
         "archief": archief[-24:]
     }
