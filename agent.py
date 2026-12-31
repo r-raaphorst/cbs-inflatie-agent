@@ -7,6 +7,7 @@ from datetime import datetime
 from google import genai
 from google.genai import types
 
+
 def haal_cbs_2025_op():
     url = "https://datasets.cbs.nl/odata/v1/CBS/86141NED/Observations"
     params = {
@@ -16,16 +17,18 @@ def haal_cbs_2025_op():
     resp = requests.get(url, params=params, timeout=30)
     resp.raise_for_status()
     data = resp.json().get("value", [])
-    
+
     if not data:
-        # Fallback: haal zonder filter de eerste rij op om te zien hoe de kolommen heten
         test_resp = requests.get(url, params={"$top": 5}, timeout=30)
-        raise ValueError(f"Geen data ontvangen van CBS 86141NED met huidige filter. Voorbeeld van API-structuur: {test_resp.json().get('value', [])[:1]}")
+        raise ValueError(
+            f"Geen data ontvangen van CBS 86141NED met huidige filter. "
+            f"Voorbeeld van API-structuur: {test_resp.json().get('value', [])[:1]}"
+        )
 
     df = pd.DataFrame(data)
     df = df[df["Perioden"].str.contains("MM", na=False)].copy()
     df["maand"] = df["Perioden"].str.replace("MM", "-")
-    
+
     piv = df.pivot(index="maand", columns="Measure", values="Value").reset_index()
     col_map = {
         "M000215": "cpi",
@@ -43,12 +46,13 @@ def haal_cbs_2025_op():
             piv[c] = pd.to_numeric(piv[c], errors="coerce")
     return piv.sort_values("maand").reset_index(drop=True)
 
+
 def haal_cbs_2015_op():
     meta_url = "https://datasets.cbs.nl/odata/v1/CBS/83131NED/MeasureCodes"
     meta_resp = requests.get(meta_url, timeout=30)
     meta_resp.raise_for_status()
     measures = meta_resp.json().get("value", [])
-    
+
     code_map = {}
     for m in measures:
         titel = m.get("Title", "").lower()
@@ -74,11 +78,13 @@ def haal_cbs_2015_op():
     resp = requests.get(obs_url, params=params, timeout=30)
     resp.raise_for_status()
     df = pd.DataFrame(resp.json().get("value", []))
+
     if df.empty or "Perioden" not in df.columns:
         return pd.DataFrame(columns=["maand", "cpi_mm", "cpia_mm", "cpi_jj", "cpia_jj"])
+
     df = df[df["Perioden"].str.contains("MM", na=False)].copy()
     df["maand"] = df["Perioden"].str.replace("MM", "-")
-    
+
     piv = df.pivot(index="maand", columns="Measure", values="Value").reset_index()
     piv = piv.rename(columns=code_map)
     for c in ["cpi_mm", "cpia_mm", "cpi_jj", "cpia_jj"]:
@@ -88,30 +94,31 @@ def haal_cbs_2015_op():
             piv[c] = pd.to_numeric(piv[c], errors="coerce")
     return piv.sort_values("maand").reset_index(drop=True)
 
+
 def haal_macro_ramingen_op():
     api_key = os.environ.get("GEMINI_API_KEY")
     client = genai.Client(api_key=api_key)
-    
+
     prompt_tekst = (
         "Zoek via Google Zoeken de meest recente macro-economische inflatieverwachtingen (CPI jaarmutatie in procenten) "
         "voor Nederland voor de komende 12 maanden van zowel het CPB (Centraal Planbureau) als Rabobank Research. "
         "Geef het resultaat uitsluitend als een geldig JSON-object zonder markdown-opmaak met exact deze velden: "
         '{"cpb_inflatie_pct": 2.5, "rabobank_inflatie_pct": 2.7, "toelichting": "Korte samenvatting van beide ramingen en publicatiedatum"}'
     )
-    
+
     response = client.models.generate_content(
-        model="gemini-helium",
+        model="gemini-3.5-flash-lite",
         contents=prompt_tekst,
         config=types.GenerateContentConfig(
             tools=[{"google_search": {}}],
             temperature=0.1
         )
     )
-    
+
     ruwe_tekst = response.text.strip()
     if ruwe_tekst.startswith("```"):
         ruwe_tekst = ruwe_tekst.strip("`").replace("json\n", "").replace("json", "").strip()
-    
+
     try:
         data = json.loads(ruwe_tekst)
         return {
@@ -126,16 +133,18 @@ def haal_macro_ramingen_op():
             "toelichting": f"Fallback gebruikt door parse-fout ({str(e)}): {ruwe_tekst[:150]}"
         }
 
+
 def genereer_voorspelling():
     df_2025 = haal_cbs_2025_op()
     df_2015 = haal_cbs_2015_op()
-    
+
+    # Volledige historie gebruiken voor nauwkeurige seizoenspatronen en trends
     hist = pd.concat([df_2015, df_2025], ignore_index=True)
     hist = hist.drop_duplicates(subset=["maand"], keep="last").sort_values("maand").reset_index(drop=True)
     hist["maand_num"] = hist["maand"].str.slice(5, 7).astype(int)
-    
+
     seizoen = hist.groupby("maand_num")["cpi_mm"].mean().to_dict()
-    
+
     recent = hist.dropna(subset=["cpi_mm", "cpia_mm"]).tail(24)
     if len(recent) > 0:
         cpia_verschil_trend = float((recent["cpi_mm"] - recent["cpia_mm"]).mean())
@@ -151,93 +160,5 @@ def genereer_voorspelling():
     macro = haal_macro_ramingen_op()
     cpb_val = macro["cpb_inflatie_pct"]
     rabo_val = macro["rabobank_inflatie_pct"]
-    
-    cbs_recent_jj = float(geldig_2025["cpi_jj"].dropna().tail(3).mean()) if not geldig_2025["cpi_jj"].dropna().empty else (cpb_val + rabo_val) / 2.0
 
-    bronnen_lijst = [cpb_val, rabo_val, cbs_recent_jj]
-    doel_jaarinflatie_verw = (0.4 * cpb_val) + (0.4 * rabo_val) + (0.2 * cbs_recent_jj)
-    doel_jaarinflatie_min = min(bronnen_lijst)
-    doel_jaarinflatie_max = max(bronnen_lijst)
-
-    verschil = abs(cpb_val - rabo_val)
-    consensus_pct = max(0.0, min(100.0, round(100.0 - (verschil * 25.0), 1)))
-
-    som_seizoen = sum(seizoen.get(m, 0.2) for m in range(1, 13))
-    correctie_verw = (doel_jaarinflatie_verw - som_seizoen) / 12.0
-    correctie_min = (doel_jaarinflatie_min - som_seizoen) / 12.0
-    correctie_max = (doel_jaarinflatie_max - som_seizoen) / 12.0
-
-    actuele_voorspelling = []
-    laatste_datum = pd.to_datetime(laatste_maand + "-01")
-    huidige_cpi = laatste_cpi
-    huidige_cpia = laatste_cpia
-
-    for i in range(1, 13):
-        doel_datum = laatste_datum + pd.DateOffset(months=i)
-        m_str = doel_datum.strftime("%Y-%m")
-        m_num = doel_datum.month
-
-        m_groei_verw = (seizoen.get(m_num, 0.2) + correctie_verw) / 100.0
-        m_groei_min = (seizoen.get(m_num, 0.2) + correctie_min) / 100.0
-        m_groei_max = (seizoen.get(m_num, 0.2) + correctie_max) / 100.0
-
-        huidige_cpi = huidige_cpi * (1 + m_groei_verw)
-        cpi_min = huidige_cpi * (1 + (m_groei_min - m_groei_verw))
-        cpi_max = huidige_cpi * (1 + (m_groei_max - m_groei_verw))
-
-        cpia_groei_verw = m_groei_verw - (cpia_verschil_trend / 100.0)
-        huidige_cpia = huidige_cpia * (1 + cpia_groei_verw)
-        cpia_min = huidige_cpia * (1 + (m_groei_min - m_groei_verw))
-        cpia_max = huidige_cpia * (1 + (m_groei_max - m_groei_verw))
-
-        actuele_voorspelling.append({
-            "maand": m_str,
-            "cpi_verwacht": round(huidige_cpi, 2),
-            "cpi_ondergrens": round(cpi_min, 2),
-            "cpi_bovengrens": round(cpi_max, 2),
-            "cpia_verwacht": round(huidige_cpia, 2),
-            "cpia_ondergrens": round(cpia_min, 2),
-            "cpia_bovengrens": round(cpia_max, 2),
-            "consensus_percentage": consensus_pct
-        })
-
-    output_pad = "voorspelling.json"
-    if os.path.exists(output_pad):
-        with open(output_pad, "r", encoding="utf-8") as f:
-            bestaande_data = json.load(f)
-    else:
-        bestaande_data = {"archief": []}
-
-    peildatum = datetime.now().strftime("%Y-%m-%d")
-    
-    archief = [item for item in bestaande_data.get("archief", []) if item.get("peildatum") != peildatum]
-    archief.append({
-        "peildatum": peildatum,
-        "bronnen": macro,
-        "consensus_percentage": consensus_pct,
-        "voorspelling": actuele_voorspelling
-    })
-
-    werkelijk_map = df_2025.set_index("maand")[["cpi", "cpia"]].to_dict("index")
-    for snap in archief:
-        for v in snap["voorspelling"]:
-            w = werkelijk_map.get(v["maand"])
-            v["cpi_werkelijk"] = round(w["cpi"], 2) if w and pd.notna(w["cpi"]) else None
-            v["cpia_werkelijk"] = round(w["cpia"], 2) if w and pd.notna(w["cpia"]) else None
-
-    eindresultaat = {
-        "laatst_bijgewerkt": peildatum,
-        "laatst_bekende_cbs_maand": laatste_maand,
-        "bronnen_info": macro,
-        "consensus_percentage": consensus_pct,
-        "actuele_voorspelling": actuele_voorspelling,
-        "archief": archief[-24:]
-    }
-
-    with open(output_pad, "w", encoding="utf-8") as f:
-        json.dump(eindresultaat, f, indent=2, ensure_ascii=False)
-
-    print("Voorspelling succesvol opgeslagen in voorspelling.json!")
-
-if __name__ == "__main__":
-    genereer_voorspelling()
+    cbs_recent_jj = float(geldig_2025["cpi_jj"].dropna().tail
