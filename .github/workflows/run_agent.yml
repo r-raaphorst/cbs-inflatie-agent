@@ -1,0 +1,28 @@
+name: CBS Inflatie Agent
+
+on:
+  schedule:
+    - cron: '0 6 * * 1' # Draait elke maandagochtend om 07:00 Nederlandse tijd
+  workflow_dispatch:    # Zorgt dat je hem ook zelf direct kunt starten
+
+permissions:
+  contents: write
+
+jobs:
+  run-forecast:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python agent.py
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add voorspelling.json
+          git commit -m "Update inflatievoorspelling" || exit 0
+          git push
