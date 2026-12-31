@@ -16,6 +16,12 @@ def haal_cbs_2025_op():
     resp = requests.get(url, params=params, timeout=30)
     resp.raise_for_status()
     data = resp.json().get("value", [])
+    
+    if not data:
+        # Fallback: haal zonder filter de eerste rij op om te zien hoe de kolommen heten
+        test_resp = requests.get(url, params={"$top": 5}, timeout=30)
+        raise ValueError(f"Geen data ontvangen van CBS 86141NED met huidige filter. Voorbeeld van API-structuur: {test_resp.json().get('value', [])[:1]}")
+
     df = pd.DataFrame(data)
     df = df[df["Perioden"].str.contains("MM", na=False)].copy()
     df["maand"] = df["Perioden"].str.replace("MM", "-")
@@ -68,6 +74,8 @@ def haal_cbs_2015_op():
     resp = requests.get(obs_url, params=params, timeout=30)
     resp.raise_for_status()
     df = pd.DataFrame(resp.json().get("value", []))
+    if df.empty or "Perioden" not in df.columns:
+        return pd.DataFrame(columns=["maand", "cpi_mm", "cpia_mm", "cpi_jj", "cpia_jj"])
     df = df[df["Perioden"].str.contains("MM", na=False)].copy()
     df["maand"] = df["Perioden"].str.replace("MM", "-")
     
