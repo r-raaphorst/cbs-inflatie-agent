@@ -20,3 +20,9 @@ Deze repository verzamelt dagelijks automatisch de nieuwste Nederlandse inflatie
 * `werkelijke_cbs`: officiële CBS-indexen, maand- en jaarmutaties.
 * `backtest`: historische modelwaarden vanaf november 2024 ter evaluatie van de nauwkeurigheid.
 * `actuele_voorspelling`: de actuele 12-maandsvoorspelling.
+
+## Ontwikkeling
+De code in dit project is grotendeels gegenereerd met behulp van Google Gemini.
+
+## Development
+The code in this repository was largely generated using Google Gemini.
