@@ -17,18 +17,16 @@
         "2027": 3.8,
         "2028": 2.1
       },
-      "ing_abn": {
-        "2027": 3.4,
+      "ing": {
+        "2027": null,
         "2028": null
       },
-      "trading_economics": {
+      "abn_amro": {
         "2027": null,
-        "2028": null,
-        "pad": null
-      },
-      "toelichting": "1) CPB: Verwachting voor 2027 bedraagt 2,7% (nationale CPI) danwel 2,5% (Europese HICP), gepubliceerd in de Macro Economische Verkenning (MEV 2027) op 15 september 2026; geen maand/kwartaal-uitsplitsing of 2028-cijfer in dit rapport. 2) DNB: Verwachting voor 2027 is 2,9% en voor 2028 is dit 2,3% (beide Europese HICP), gepubliceerd in de Najaarsraming op 18 december 2026; geen maand/kwartaal-uitsplitsing. 3) Rabobank: Verwachting voor 2027 is 3,8% en voor 2028 is dit 2,1% (Europese HICP), gepubliceerd in het Economisch Kwartaalbericht rond december 2026; geen maand/kwartaal-uitsplitsing. 4) ING Research: Verwachting voor 2027 is 3,4% (nationale CPI), gepubliceerd in de Outlook Nederland 2027 op 19 november 2026; geen maand/kwartaal-uitsplitsing of 2028-cijfer. ABN AMRO geeft in recente publicaties geen afzonderlijke jaarcijfers voor 2027/2028 die hier van afwijken. 5) Trading Economics: Biedt geen specifiek gepubliceerd vast jaarcijfer voor 2027/2028 of gedetailleerd maand-/kwartaalpad in de geraadpleegde openbare modelprognoses (geen expliciete numerieke paden beschikbaar gesteld in de actuele indexweergave)."
+        "2028": null
+      }
     },
-    "toelichting": "1) CPB: Verwachting voor 2027 bedraagt 2,7% (nationale CPI) danwel 2,5% (Europese HICP), gepubliceerd in de Macro Economische Verkenning (MEV 2027) op 15 september 2026; geen maand/kwartaal-uitsplitsing of 2028-cijfer in dit rapport. 2) DNB: Verwachting voor 2027 is 2,9% en voor 2028 is dit 2,3% (beide Europese HICP), gepubliceerd in de Najaarsraming op 18 december 2026; geen maand/kwartaal-uitsplitsing. 3) Rabobank: Verwachting voor 2027 is 3,8% en voor 2028 is dit 2,1% (Europese HICP), gepubliceerd in het Economisch Kwartaalbericht rond december 2026; geen maand/kwartaal-uitsplitsing. 4) ING Research: Verwachting voor 2027 is 3,4% (nationale CPI), gepubliceerd in de Outlook Nederland 2027 op 19 november 2026; geen maand/kwartaal-uitsplitsing of 2028-cijfer. ABN AMRO geeft in recente publicaties geen afzonderlijke jaarcijfers voor 2027/2028 die hier van afwijken. 5) Trading Economics: Biedt geen specifiek gepubliceerd vast jaarcijfer voor 2027/2028 of gedetailleerd maand-/kwartaalpad in de geraadpleegde openbare modelprognoses (geen expliciete numerieke paden beschikbaar gesteld in de actuele indexweergave)."
+    "toelichting": "CPB: 2,7% (CPI, MEV 2027, gepubliceerd 15 september 2026; voor 2028 ontbreekt een raming). DNB: 2,9% voor 2027 en 2,3% voor 2028 (beide HICP, Najaarsraming gepubliceerd 18 december 2026). Rabobank: 3,8% voor 2027 en 2,1% voor 2028 (beide HICP, Economisch Kwartaalbericht 2026 Q4 gepubliceerd 2 december 2026). ING en ABN AMRO publiceren in hun geraadpleegde recente Nederland-rapporten geen concrete jaargemiddelde inflatiecijfers voor 2027 en 2028, waardoor deze op null zijn gezet."
   },
   "consensus_percentage": 72.5,
   "werkelijke_cbs": [
@@ -830,18 +828,16 @@
             "2027": 3.8,
             "2028": 2.1
           },
-          "ing_abn": {
-            "2027": 3.4,
+          "ing": {
+            "2027": null,
             "2028": null
           },
-          "trading_economics": {
+          "abn_amro": {
             "2027": null,
-            "2028": null,
-            "pad": null
-          },
-          "toelichting": "1) CPB: Verwachting voor 2027 bedraagt 2,7% (nationale CPI) danwel 2,5% (Europese HICP), gepubliceerd in de Macro Economische Verkenning (MEV 2027) op 15 september 2026; geen maand/kwartaal-uitsplitsing of 2028-cijfer in dit rapport. 2) DNB: Verwachting voor 2027 is 2,9% en voor 2028 is dit 2,3% (beide Europese HICP), gepubliceerd in de Najaarsraming op 18 december 2026; geen maand/kwartaal-uitsplitsing. 3) Rabobank: Verwachting voor 2027 is 3,8% en voor 2028 is dit 2,1% (Europese HICP), gepubliceerd in het Economisch Kwartaalbericht rond december 2026; geen maand/kwartaal-uitsplitsing. 4) ING Research: Verwachting voor 2027 is 3,4% (nationale CPI), gepubliceerd in de Outlook Nederland 2027 op 19 november 2026; geen maand/kwartaal-uitsplitsing of 2028-cijfer. ABN AMRO geeft in recente publicaties geen afzonderlijke jaarcijfers voor 2027/2028 die hier van afwijken. 5) Trading Economics: Biedt geen specifiek gepubliceerd vast jaarcijfer voor 2027/2028 of gedetailleerd maand-/kwartaalpad in de geraadpleegde openbare modelprognoses (geen expliciete numerieke paden beschikbaar gesteld in de actuele indexweergave)."
+            "2028": null
+          }
         },
-        "toelichting": "1) CPB: Verwachting voor 2027 bedraagt 2,7% (nationale CPI) danwel 2,5% (Europese HICP), gepubliceerd in de Macro Economische Verkenning (MEV 2027) op 15 september 2026; geen maand/kwartaal-uitsplitsing of 2028-cijfer in dit rapport. 2) DNB: Verwachting voor 2027 is 2,9% en voor 2028 is dit 2,3% (beide Europese HICP), gepubliceerd in de Najaarsraming op 18 december 2026; geen maand/kwartaal-uitsplitsing. 3) Rabobank: Verwachting voor 2027 is 3,8% en voor 2028 is dit 2,1% (Europese HICP), gepubliceerd in het Economisch Kwartaalbericht rond december 2026; geen maand/kwartaal-uitsplitsing. 4) ING Research: Verwachting voor 2027 is 3,4% (nationale CPI), gepubliceerd in de Outlook Nederland 2027 op 19 november 2026; geen maand/kwartaal-uitsplitsing of 2028-cijfer. ABN AMRO geeft in recente publicaties geen afzonderlijke jaarcijfers voor 2027/2028 die hier van afwijken. 5) Trading Economics: Biedt geen specifiek gepubliceerd vast jaarcijfer voor 2027/2028 of gedetailleerd maand-/kwartaalpad in de geraadpleegde openbare modelprognoses (geen expliciete numerieke paden beschikbaar gesteld in de actuele indexweergave)."
+        "toelichting": "CPB: 2,7% (CPI, MEV 2027, gepubliceerd 15 september 2026; voor 2028 ontbreekt een raming). DNB: 2,9% voor 2027 en 2,3% voor 2028 (beide HICP, Najaarsraming gepubliceerd 18 december 2026). Rabobank: 3,8% voor 2027 en 2,1% voor 2028 (beide HICP, Economisch Kwartaalbericht 2026 Q4 gepubliceerd 2 december 2026). ING en ABN AMRO publiceren in hun geraadpleegde recente Nederland-rapporten geen concrete jaargemiddelde inflatiecijfers voor 2027 en 2028, waardoor deze op null zijn gezet."
       },
       "consensus_percentage": 72.5,
       "voorspelling": [
