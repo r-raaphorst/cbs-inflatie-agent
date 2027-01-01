@@ -112,6 +112,7 @@ def haal_macro_ramingen_op():
         "voor Nederland voor de komende 12 maanden van zowel het CPB (Centraal Planbureau) als Rabobank Research. "
         "Geef het resultaat uitsluitend als een geldig JSON-object zonder markdown-opmaak met exact deze velden: "
         '{"cpb_inflatie_pct": 2.5, "rabobank_inflatie_pct": 2.7, "toelichting": "Korte samenvatting van beide ramingen en publicatiedatum"}'
+        "Geef in de korte samenvatting ook aan welke bron er over voorspellende gegevens per maand beschikt"
     )
 
     response = client.models.generate_content(
