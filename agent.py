@@ -141,6 +141,7 @@ def haal_macro_ramingen_op():
 
     try:
         data = json.loads(ruwe_tekst)
+        toelichting_tekst = str(data.pop("toelichting", "Ramingen opgehaald via Gemini Search."))
         cpb_2027 = data.get("cpb", {}).get("2027")
         rabo_2027 = data.get("rabobank", {}).get("2027")
         
@@ -148,13 +149,13 @@ def haal_macro_ramingen_op():
             "cpb_inflatie_pct": float(cpb_2027) if cpb_2027 is not None else 2.5,
             "rabobank_inflatie_pct": float(rabo_2027) if rabo_2027 is not None else 2.5,
             "alle_bronnen": data,
-            toelichting_tekst = str(data.pop("toelichting", "Ramingen opgehaald via Gemini Search."))
+            "toelichting": toelichting_tekst
         }
     except Exception as e:
         return {
             "cpb_inflatie_pct": 2.5,
             "rabobank_inflatie_pct": 2.5,
-            "toelichting": toelichting_tekst
+            "toelichting": f"Fallback gebruikt door parse-fout ({str(e)}): {ruwe_tekst}"
         }
 
 def genereer_backtest(hist, geldig_2025, start_maand="2024-11"):
