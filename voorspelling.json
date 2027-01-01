@@ -4,7 +4,7 @@
   "bronnen_info": {
     "cpb_inflatie_pct": 2.7,
     "rabobank_inflatie_pct": 4.1,
-    "toelichting": "Het CPB raamt in de Macro-Economische Verkenning (september 2026) een CPI-inflatie van 2,7% voor 2027. Rabobank Research verhoogde in de Inflatiemonitor (november 2026) de HICP-inflatieraming voor 2027 naar 4,1% door aanhoudende druk op energie- en transportprijzen."
+    "toelichting": "Het CPB raamt in de Macro Economische Verkenning (gepubliceerd op 15 september 2026) de gemiddelde CPI-inflatie voor 2027 op 2,7%. Rabobank Research verwacht in de Inflatiemonitor (gepubliceerd op 4 november 2026) een piek in de CPI-inflatie rond de 4,1% voor het begin van 2027. Beide instellingen publiceren hun ramingen als jaargemiddelden of kwartaalcijfers; geen van beide beschikt over een officiële maand-voor-maand voorspelling voor elke individuele maand van de komende 12 maanden."
   },
   "consensus_percentage": 65.0,
   "werkelijke_cbs": [
@@ -793,7 +793,7 @@
       "bronnen": {
         "cpb_inflatie_pct": 2.7,
         "rabobank_inflatie_pct": 4.1,
-        "toelichting": "Het CPB raamt in de Macro-Economische Verkenning (september 2026) een CPI-inflatie van 2,7% voor 2027. Rabobank Research verhoogde in de Inflatiemonitor (november 2026) de HICP-inflatieraming voor 2027 naar 4,1% door aanhoudende druk op energie- en transportprijzen."
+        "toelichting": "Het CPB raamt in de Macro Economische Verkenning (gepubliceerd op 15 september 2026) de gemiddelde CPI-inflatie voor 2027 op 2,7%. Rabobank Research verwacht in de Inflatiemonitor (gepubliceerd op 4 november 2026) een piek in de CPI-inflatie rond de 4,1% voor het begin van 2027. Beide instellingen publiceren hun ramingen als jaargemiddelden of kwartaalcijfers; geen van beide beschikt over een officiële maand-voor-maand voorspelling voor elke individuele maand van de komende 12 maanden."
       },
       "consensus_percentage": 65.0,
       "voorspelling": [
