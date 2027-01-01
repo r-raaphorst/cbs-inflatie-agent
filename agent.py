@@ -116,12 +116,12 @@ def haal_macro_ramingen_op():
         "4) ING Research en/of ABN AMRO Group Economics, "
         "5) Trading Economics (Netherlands Inflation Rate Forecast - inclusief maand- en kwartaalpaden). "
         "Belangrijke regels: "
-        "- Gebruik uitsluitend cijfers die je daadwerkelijk in recente publicaties vindt. Vul null in als een bron niet gevonden is (verzin geen getallen). "
+        "- Gebruik uitsluitend cijfers die je daadwerkelijk in recente publicaties vindt. Vul null in als een cijfer ontbreekt. "
         "- Geef in de toelichting per bron aan: het gevonden cijfer, of het om nationale CPI of Europese HICP gaat, de publicatiedatum van het rapport, en of deze bron een uitsplitsing per maand of kwartaal geeft. "
-        "Geef het resultaat uitsluitend als een geldig JSON-object zonder markdown-opmaak met exact deze velden: "
-        '{"cpb_inflatie_pct": null, "dnb_inflatie_pct": null, "rabobank_inflatie_pct": null, '
-        '"ing_abn_inflatie_pct": null, "trading_economics_pct": null, '
-        '"trading_economics_pad": "Noteer hier de exacte maand- of kwartaalcijfers van Trading Economics indien gevonden", '
+        "Geef het resultaat uitsluitend als een geldig JSON-object zonder markdown-opmaak met exact deze structuur: "
+        '{"cpb": {"2027": null, "2028": null}, "dnb": {"2027": null, "2028": null}, '
+        '"rabobank": {"2027": null, "2028": null}, "ing_abn": {"2027": null, "2028": null}, '
+        '"trading_economics": {"2027": null, "2028": null, "pad": "Noteer hier de exacte maand- of kwartaalcijfers indien gevonden"}, '
         '"toelichting": "Gestructureerde analyse per bron (cijfer, CPI/HICP, publicatiedatum en beschikbaarheid maand-/kwartaaldata)"}'
     )
 
@@ -140,16 +140,20 @@ def haal_macro_ramingen_op():
 
     try:
         data = json.loads(ruwe_tekst)
+        cpb_2027 = data.get("cpb", {}).get("2027")
+        rabo_2027 = data.get("rabobank", {}).get("2027")
+        
         return {
-            "cpb_inflatie_pct": float(data.get("cpb_inflatie_pct", 2.5)),
-            "rabobank_inflatie_pct": float(data.get("rabobank_inflatie_pct", 2.5)),
+            "cpb_inflatie_pct": float(cpb_2027) if cpb_2027 is not None else 2.5,
+            "rabobank_inflatie_pct": float(rabo_2027) if rabo_2027 is not None else 2.5,
+            "alle_bronnen": data,
             "toelichting": str(data.get("toelichting", "Ramingen opgehaald via Gemini Search."))
         }
     except Exception as e:
         return {
             "cpb_inflatie_pct": 2.5,
             "rabobank_inflatie_pct": 2.5,
-            "toelichting": f"Fallback gebruikt door parse-fout ({str(e)}): {ruwe_tekst[:150]}"
+            "toelichting": f"Fallback gebruikt door parse-fout ({str(e)}): {ruwe_tekst}"
         }
 
 def genereer_backtest(hist, geldig_2025, start_maand="2024-11"):
