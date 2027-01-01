@@ -109,20 +109,21 @@ def haal_macro_ramingen_op():
 
     prompt_tekst = (
         "Zoek via Google Zoeken naar de meest recente macro-economische inflatieverwachtingen (jaarmutatie in procenten) "
-        "voor Nederland voor 2027 en 2028 van deze 5 bronnen: "
+        "voor Nederland voor 2027 en 2028 van deze 5 Nederlandse bronnen: "
         "1) CPB (Centraal Planbureau - CEP of MEV), "
         "2) DNB (De Nederlandsche Bank - Voorjaars- of Najaarsraming), "
-        "3) Rabobank Research (Economisch Kwartaalbericht / inflatievooruitzichten), "
-        "4) ING Research en/of ABN AMRO Group Economics, "
-        "5) Trading Economics (Netherlands Inflation Rate Forecast - inclusief maand- en kwartaalpaden). "
+        "3) Rabobank Research (Economisch Kwartaalbericht), "
+        "4) ING Research (Economisch Beeld / Outlook Nederland), "
+        "5) ABN AMRO Group Economics (Macro / Nederland-raming). "
         "Belangrijke regels: "
-        "- Gebruik uitsluitend cijfers die je daadwerkelijk in recente publicaties vindt. Vul null in als een cijfer ontbreekt. "
-        "- Geef in de toelichting per bron aan: het gevonden cijfer, of het om nationale CPI of Europese HICP gaat, de publicatiedatum van het rapport, en of deze bron een uitsplitsing per maand of kwartaal geeft. "
+        "- Geef bij elke bron altijd voorrang aan de nationale CPI-raming als die wordt genoemd; gebruik alleen de Europese HICP als de bron geen nationale CPI publiceert. "
+        "- Gebruik uitsluitend cijfers uit daadwerkelijk gevonden publicaties. Vul null in als een cijfer ontbreekt (verzin niets). "
+        "- Vermeld in de toelichting per bron kort: het cijfer, of het CPI of HICP betreft, en de publicatiedatum. "
         "Geef het resultaat uitsluitend als een geldig JSON-object zonder markdown-opmaak met exact deze structuur: "
         '{"cpb": {"2027": null, "2028": null}, "dnb": {"2027": null, "2028": null}, '
-        '"rabobank": {"2027": null, "2028": null}, "ing_abn": {"2027": null, "2028": null}, '
-        '"trading_economics": {"2027": null, "2028": null, "pad": "Noteer hier de exacte maand- of kwartaalcijfers indien gevonden"}, '
-        '"toelichting": "Gestructureerde analyse per bron (cijfer, CPI/HICP, publicatiedatum en beschikbaarheid maand-/kwartaaldata)"}'
+        '"rabobank": {"2027": null, "2028": null}, "ing": {"2027": null, "2028": null}, '
+        '"abn_amro": {"2027": null, "2028": null}, '
+        '"toelichting": "Korte gestructureerde samenvatting per bron met cijfer, CPI/HICP en publicatiedatum"}'
     )
 
     response = client.models.generate_content(
@@ -147,13 +148,13 @@ def haal_macro_ramingen_op():
             "cpb_inflatie_pct": float(cpb_2027) if cpb_2027 is not None else 2.5,
             "rabobank_inflatie_pct": float(rabo_2027) if rabo_2027 is not None else 2.5,
             "alle_bronnen": data,
-            "toelichting": str(data.get("toelichting", "Ramingen opgehaald via Gemini Search."))
+            toelichting_tekst = str(data.pop("toelichting", "Ramingen opgehaald via Gemini Search."))
         }
     except Exception as e:
         return {
             "cpb_inflatie_pct": 2.5,
             "rabobank_inflatie_pct": 2.5,
-            "toelichting": f"Fallback gebruikt door parse-fout ({str(e)}): {ruwe_tekst}"
+            "toelichting": toelichting_tekst
         }
 
 def genereer_backtest(hist, geldig_2025, start_maand="2024-11"):
