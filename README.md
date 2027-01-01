@@ -16,9 +16,7 @@ Deze repository verzamelt dagelijks automatisch de nieuwste Nederlandse inflatie
 * **Automatische run:** Draait via GitHub Actions dagelijks om 06:00 UTC (`.github/workflows/run_agent.yml`) en werkt `voorspelling.json` automatisch bij.
 
 ## Waarvoor de gegevens worden gebruikt
-`voorspelling.json` dient als centraal bronbestand voor een **Excel-werkboek (`tabel-CBS`)**. Via een VBA-macro (`Alles_Importeren_Van_GitHub`) worden in één keer alle gegevens vanaf november 2024 geïmporteerd:
-* `werkelijke_cbs`: officiële CBS-indexen, maand- en jaarmutaties (kolommen `B, C, E, F, G, H`).
-* `backtest`: historische modelwaarden vanaf november 2024 ter evaluatie van de nauwkeurigheid (kolommen `AD–AJ`).
-* `actuele_voorspelling`: de actuele 12-maandsvoorspelling (kolommen `AD–AJ`).
-
-Voor maanden waarin het CBS nog geen definitieve waarde heeft gepubliceerd, plaatst Excel in kolommen `B` en `C` automatisch een verwijzende formule naar de voorspelling. Zodra een nieuw CBS-cijfer beschikbaar is, wordt de formule bij de volgende import overschreven door de werkelijke waarde.
+`voorspelling.json` dient als centraal bronbestand voor een **Excel-werkboek**. Via een VBA-macro kunnen in één keer alle gegevens vanaf november 2024 geïmporteerd worden:
+* `werkelijke_cbs`: officiële CBS-indexen, maand- en jaarmutaties.
+* `backtest`: historische modelwaarden vanaf november 2024 ter evaluatie van de nauwkeurigheid.
+* `actuele_voorspelling`: de actuele 12-maandsvoorspelling.
