@@ -108,11 +108,21 @@ def haal_macro_ramingen_op():
     client = genai.Client(api_key=api_key)
 
     prompt_tekst = (
-        "Zoek via Google Zoeken de meest recente macro-economische inflatieverwachtingen (CPI jaarmutatie in procenten) "
-        "voor Nederland voor de komende 12 maanden van zowel het CPB (Centraal Planbureau) als Rabobank Research. "
+        "Zoek via Google Zoeken naar de meest recente macro-economische inflatieverwachtingen (jaarmutatie in procenten) "
+        "voor Nederland voor 2027 en 2028 van deze 5 bronnen: "
+        "1) CPB (Centraal Planbureau - CEP of MEV), "
+        "2) DNB (De Nederlandsche Bank - Voorjaars- of Najaarsraming), "
+        "3) Rabobank Research (Economisch Kwartaalbericht / inflatievooruitzichten), "
+        "4) ING Research en/of ABN AMRO Group Economics, "
+        "5) Trading Economics (Netherlands Inflation Rate Forecast - inclusief maand- en kwartaalpaden). "
+        "Belangrijke regels: "
+        "- Gebruik uitsluitend cijfers die je daadwerkelijk in recente publicaties vindt. Vul null in als een bron niet gevonden is (verzin geen getallen). "
+        "- Geef in de toelichting per bron aan: het gevonden cijfer, of het om nationale CPI of Europese HICP gaat, de publicatiedatum van het rapport, en of deze bron een uitsplitsing per maand of kwartaal geeft. "
         "Geef het resultaat uitsluitend als een geldig JSON-object zonder markdown-opmaak met exact deze velden: "
-        '{"cpb_inflatie_pct": 2.5, "rabobank_inflatie_pct": 2.7, "toelichting": "Korte samenvatting van beide ramingen en publicatiedatum"}'
-        "Geef in de korte samenvatting ook aan welke bron er over voorspellende gegevens per maand beschikt"
+        '{"cpb_inflatie_pct": null, "dnb_inflatie_pct": null, "rabobank_inflatie_pct": null, '
+        '"ing_abn_inflatie_pct": null, "trading_economics_pct": null, '
+        '"trading_economics_pad": "Noteer hier de exacte maand- of kwartaalcijfers van Trading Economics indien gevonden", '
+        '"toelichting": "Gestructureerde analyse per bron (cijfer, CPI/HICP, publicatiedatum en beschikbaarheid maand-/kwartaaldata)"}'
     )
 
     response = client.models.generate_content(
