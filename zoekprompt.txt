@@ -1,5 +1,4 @@
-Zoek via Google Zoeken naar de meest recente macro-economische
-inflatieverwachtingen voor Nederland voor 2027 en 2028.
+Zoek via Google Zoeken naar de meest recente macro-economische inflatieverwachtingen voor Nederland voor 2027 en 2028.
 
 Gebruik deze vijf bronnen:
 
@@ -15,18 +14,30 @@ BELANGRIJKE REGELS
 - Geef voorrang aan de nationale CPI.
 - Gebruik HICP uitsluitend wanneer CPI niet beschikbaar is.
 - Maak altijd onderscheid tussen CPI en HICP.
-- Gebruik geen voorspellingen voor het eurogebied als vervanging
-  voor Nederlandse voorspellingen.
+- Gebruik geen voorspellingen voor het eurogebied als vervanging voor Nederlandse voorspellingen.
 - Vermeld de publicatiedatum.
 - Vermeld de URL van de oorspronkelijke publicatie.
 - Gebruik null wanneer een cijfer ontbreekt.
 - Verzin geen percentages, datums of bronnen.
 - Geef uitsluitend een geldig JSON-object terug.
 
+BRONSELECTIE EN ACTUALITEIT
+
+- Zoek voor iedere instelling afzonderlijk naar de meest recente publicatie.
+- Controleer expliciet of er een nieuwere publicatie beschikbaar is.
+- Gebruik uitsluitend oorspronkelijke publicaties van de betreffende instelling.
+- Geef voorrang aan officiële websites van CPB, DNB, Rabobank, ING en ABN AMRO.
+- Controleer de publicatiedatum voordat een prognose wordt geselecteerd.
+- Gebruik voor iedere bron de meest recente beschikbare raming voor het betreffende prognosejaar.
+- Neem geen oudere raming wanneer een nieuwere beschikbaar is.
+- Gebruik geen cijfers uit nieuwsartikelen wanneer de oorspronkelijke publicatie beschikbaar is.
+- Vermeld per bron de exacte publicatiedatum en oorspronkelijke URL.
+- Maak expliciet onderscheid tussen CPI en HICP.
+- Als een prognose niet betrouwbaar kan worden vastgesteld, gebruik dan null.
+
 BESCHRIJVENDE VERWACHTINGEN
 
-Zoek per bron ook naar uitspraken over de verwachte
-inflatieontwikkeling gedurende het jaar.
+Zoek per bron ook naar uitspraken over de verwachte inflatieontwikkeling gedurende het jaar.
 
 Let daarbij op:
 
@@ -38,11 +49,9 @@ Let daarbij op:
 - Ontwikkeling van diensteninflatie.
 - Verwachte effecten van belastingwijzigingen.
 
-Neem alleen uitspraken op die daadwerkelijk in de
-gevonden publicaties staan.
+Neem alleen uitspraken op die daadwerkelijk in de gevonden publicaties staan.
 
-Zet beschrijvende verwachtingen nog NIET om naar
-zelfbedachte numerieke correcties.
+Zet beschrijvende verwachtingen nog NIET om naar zelfbedachte numerieke correcties.
 
 JSON-STRUCTUUR
 
