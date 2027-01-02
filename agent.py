@@ -6,7 +6,7 @@ import numpy as np
 from datetime import datetime
 from google import genai
 from google.genai import types
-
+from pathlib import Path
 
 def haal_cbs_2025_op():
     url = "https://datasets.cbs.nl/odata/v1/CBS/86141NED/Observations"
@@ -107,24 +107,8 @@ def haal_macro_ramingen_op():
     api_key = os.environ.get("GEMINI_API_KEY")
     client = genai.Client(api_key=api_key)
 
-    prompt_tekst = (
-        "Zoek via Google Zoeken naar de meest recente macro-economische inflatieverwachtingen (jaarmutatie in procenten) "
-        "voor Nederland voor 2027 en 2028 van deze 5 Nederlandse bronnen: "
-        "1) CPB (Centraal Planbureau - CEP of MEV), "
-        "2) DNB (De Nederlandsche Bank - Voorjaars- of Najaarsraming), "
-        "3) Rabobank Research (Economisch Kwartaalbericht), "
-        "4) ING Research (Economisch Beeld / Outlook Nederland), "
-        "5) ABN AMRO Group Economics (Macro / Nederland-raming). "
-        "Belangrijke regels: "
-        "- Geef bij elke bron altijd voorrang aan de nationale CPI-raming als die wordt genoemd; gebruik alleen de Europese HICP als de bron geen nationale CPI publiceert. "
-        "- Gebruik uitsluitend cijfers uit daadwerkelijk gevonden publicaties. Vul null in als een cijfer ontbreekt (verzin niets). "
-        "- Vermeld in de toelichting per bron kort: het cijfer, of het CPI of HICP betreft, en de publicatiedatum. "
-        "Geef het resultaat uitsluitend als een geldig JSON-object zonder markdown-opmaak met exact deze structuur: "
-        '{"cpb": {"2027": null, "2028": null}, "dnb": {"2027": null, "2028": null}, '
-        '"rabobank": {"2027": null, "2028": null}, "ing": {"2027": null, "2028": null}, '
-        '"abn_amro": {"2027": null, "2028": null}, '
-        '"toelichting": "Korte gestructureerde samenvatting per bron met cijfer, CPI/HICP en publicatiedatum"}'
-    )
+prompt_pad = Path(__file__).resolve().parent / "zoekprompt.txt"
+prompt_tekst = prompt_pad.read_text(encoding="utf-8")
 
     response = client.models.generate_content(
         model="gemini-3.5-flash-lite",
