@@ -10,23 +10,100 @@
         "2028": null
       },
       "dnb": {
-        "2027": 2.9,
-        "2028": 2.3
+        "2027": 2.3,
+        "2028": null
       },
       "rabobank": {
         "2027": 3.8,
+        "2021": null,
         "2028": 2.1
       },
       "ing": {
-        "2027": 3.4,
+        "2027": 2.7,
         "2028": null
       },
       "abn_amro": {
         "2027": 3.2,
         "2028": null
-      }
+      },
+      "bron_details": [
+        {
+          "bron": "CPB",
+          "publicatiedatum": "15 september 2026",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNRjRd0ltWzQCCVGzGeMYiP5QotQ_K6LbfNezb2OIediLxutBf6d4ptzrAexsNrSSBCf3Q9wo7ycWK8ZbSVQLChIsrGjtpG9h5nDgBntofkfOb8N6un2HCIn2yAh38Cuz3jA8KoNc6IfzuueHkZmgVyjdd",
+          "inflatiemaatstaf": "CPI",
+          "prognose_2027": 2.7,
+          "prognose_2028": null
+        },
+        {
+          "bron": "DNB",
+          "publicatiedatum": "19 december 2025",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtB4gzMhWTI6X72Swfk1SGHrD480jUgfnl5aLD6ksmOav1F8zyfpiv2RA1q9tRcL1DJy42CYfEqS3BjAzrXztZw1bzZni7-dRJBeH2yE0BBdR_vFdCv7eJj-ETq-2BM4UB2jTLMCDf4GG_WGcr08Sx11Kx6WgbcxLjetwhOJBwcZwDBcQsSzMeU6pGMYPw-j8IjXrT2nqFhnA=",
+          "inflatiemaatstaf": "HICP",
+          "prognose_2027": 2.3,
+          "prognose_2028": null
+        },
+        {
+          "bron": "Rabobank",
+          "publicatiedatum": "3 december 2026",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8MTauibSkiZUtxD5Y-fu-FxoVkylpI1gRAEfXRjNNFswV_76k8pPNB5TPj_Wngd3M7NItFvlPBvscUg-QKA_Xdb_CxT08xDFjbF50jNfQ4zqXEC-pt7YBud1fMB8PDQqWvySndedgr6yNic7Mna1e76j3k7cuiqjxrr60iUIE-9QWIyM=",
+          "inflatiemaatstaf": "HICP",
+          "prognose_2027": 3.8,
+          "prognose_2028": 2.1
+        },
+        {
+          "bron": "ING Research",
+          "publicatiedatum": "3 september 2026",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHItvQN0W4Afzn8IfyrDdhRuC2llpAhQubi7Ux_xtcoNXCWRBAOyeRjRN3P0WkdxKM1gMWWRfF7YJIeOcQaRVK0Z2HFukB6Y6EjIDLkZ94Lxmt94P7hj61IcX9CMoRegwp4UmpyXc_VUl0El0GGdXrwAms1MxxtWIF81yfvP2rnypYOvh4J9hkgcuUGdjlB8ca-p7K5LPsINA==",
+          "inflatiemaatstaf": "HICP",
+          "prognose_2027": 2.7,
+          "prognose_2028": null
+        },
+        {
+          "bron": "ABN AMRO Group Economics",
+          "publicatiedatum": "10 november 2026",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdoiaLdOe-2HkGCxx_1OlDpwMZqiemptWdPh2pGEwWUwqznnWCCrDWqm8z11ZSiFE3gTgcJJq2JG1q3lbtWlhho4ii3hMk7aJfWaiHhUCO4qvwXpEJx5K0zkY8vKNwcAYSZKE_NGZiVI78-vJszi3cg7rzA2a2vfC7baO_l_ZAm326YYP2Uut5jqlHjUtvjGxt_FqXBJASbXGeiaj21qhUIZz1GFfA",
+          "inflatiemaatstaf": "HICP",
+          "prognose_2027": 3.2,
+          "prognose_2028": null
+        }
+      ],
+      "verwachte_ontwikkeling": [
+        {
+          "bron": "CPB",
+          "periode": "2027",
+          "onderwerp": "energieprijzen",
+          "richting": "stijgend",
+          "beschrijving": "Hogere energieprijzen stuwen de prijzen op in 2027, naast stijgende zorgpremies.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNRjRd0ltWzQCCVGzGeMYiP5QotQ_K6LbfNezb2OIediLxutBf6d4ptzrAexsNrSSBCf3Q9wo7ycWK8ZbSVQLChIsrGjtpG9h5nDgBntofkfOb8N6un2HCIn2yAh38Cuz3jA8KoNc6IfzuueHkZmgVyjdd"
+        },
+        {
+          "bron": "Rabobank",
+          "periode": "begin 2027",
+          "onderwerp": "algemeen",
+          "richting": "stijgend",
+          "beschrijving": "De inflatie stijgt naar verwachting in januari 2027 tot boven de 4 procent door doorwerking van dure energie naar voedsel en productie.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVqR0JLittiMCYPF4ZhxNhwcvCmeExHEJjudW0gRwIABlwnVqrgxP75VgG-ZuJZoyRFOs9kz5LOMroX8slZCJWshMT2KHd2ZMPDg-MHn6QYYbSSYhotJsUCNoWupUHEbDrtmXM9xtOWm0TjNydj8wd0jWVe-cnzWTG"
+        },
+        {
+          "bron": "Rabobank",
+          "periode": "2028",
+          "onderwerp": "algemeen",
+          "richting": "dalend",
+          "beschrijving": "In 2028 daalt de inflatie naar verwachting tot 2,1%.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHC4BpQpp2V_Eu1L-W6F1xSdPok8JXJs3BEY-3sKZ_OwTN-FWpIYuVnF8CQs36XHlAryNuuSOCuZ6d0pMM3s8lpQ5H7dkdI5pCoGN2bp8lyu8QogUzlyfbBIjZbp-px2n-mGCHNNateaMRH6XsUC5UtvQodo6_usX8TdDBDumit7a8h6MFLeDnt0BE1Mrno96K_oGaN_6XocJ7VRvWBhjVbL_qQZYySOS7ExQlzPOHm19zvdxlFFKoxQNw2aV7zTHaO"
+        },
+        {
+          "bron": "ING Research",
+          "periode": "eerste kwartaal 2027",
+          "onderwerp": "algemeen",
+          "richting": "stijgend",
+          "beschrijving": "Voor headline HICP wordt verwacht dat de inflatie in het eerste kwartaal van 2027 piekt, waarbij de inflatie richting de 4% oploopt door indirecte effecten van energie en voedsel.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBxisgsfFjOgx6cjXJhKhsR7kDoXwFVSK8warZApquOPp3wB3JO776QzdGp4PF62RIg29D2vaJTEfnD1aMCHmJoMVzbttuPRi97o6POe5xjVg88DWDNA3Ccm2U1PXVdlbqhk70bWsyNMxCUqeA6PqIHmW43ysCZ2AihsP5NXkUpK2aBQ3vd4MHzc_7e6Mrkr1AudVqciOQOA--"
+        }
+      ]
     },
-    "toelichting": "CPB raamt een CPI-inflatie van 2,7% voor 2027 (publicatiedatum september 2026/MEV 2027). DNB raamt een HICP-inflatie van 2,9% voor 2027 en 2,3% voor 2028 (publicatiedatum 18 december 2026/Najaarsraming). Rabobank raamt een HICP-inflatie van 3,8% voor 2027 en 2,1% voor 2028 (publicatiedatum 3 december 2026/Economisch Kwartaalbericht 2026Q4). ING raamt een HICP-inflatie van 3,4% voor 2027 (publicatiedatum 19 november 2026/Outlook Nederland 2027). ABN AMRO raamt een HICP-inflatie van 3,2% voor 2027 (publicatiedatum 10 november 2026/Nederland - Veerkrachtig, maar niet immuun)."
+    "toelichting": "De opgegeven cijfers zijn afkomstig uit de meest recent gevonden macro-economische publicaties van de respectievelijke bronnen per eind 2026. Waar beschikbaar is prioriteit gegeven aan de nationale CPI (zoals bij het CPB), en anders is HICP gebruikt."
   },
   "consensus_percentage": 72.5,
   "werkelijke_cbs": [
@@ -998,23 +1075,100 @@
             "2028": null
           },
           "dnb": {
-            "2027": 2.9,
-            "2028": 2.3
+            "2027": 2.3,
+            "2028": null
           },
           "rabobank": {
             "2027": 3.8,
+            "2021": null,
             "2028": 2.1
           },
           "ing": {
-            "2027": 3.4,
+            "2027": 2.7,
             "2028": null
           },
           "abn_amro": {
             "2027": 3.2,
             "2028": null
-          }
+          },
+          "bron_details": [
+            {
+              "bron": "CPB",
+              "publicatiedatum": "15 september 2026",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNRjRd0ltWzQCCVGzGeMYiP5QotQ_K6LbfNezb2OIediLxutBf6d4ptzrAexsNrSSBCf3Q9wo7ycWK8ZbSVQLChIsrGjtpG9h5nDgBntofkfOb8N6un2HCIn2yAh38Cuz3jA8KoNc6IfzuueHkZmgVyjdd",
+              "inflatiemaatstaf": "CPI",
+              "prognose_2027": 2.7,
+              "prognose_2028": null
+            },
+            {
+              "bron": "DNB",
+              "publicatiedatum": "19 december 2025",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtB4gzMhWTI6X72Swfk1SGHrD480jUgfnl5aLD6ksmOav1F8zyfpiv2RA1q9tRcL1DJy42CYfEqS3BjAzrXztZw1bzZni7-dRJBeH2yE0BBdR_vFdCv7eJj-ETq-2BM4UB2jTLMCDf4GG_WGcr08Sx11Kx6WgbcxLjetwhOJBwcZwDBcQsSzMeU6pGMYPw-j8IjXrT2nqFhnA=",
+              "inflatiemaatstaf": "HICP",
+              "prognose_2027": 2.3,
+              "prognose_2028": null
+            },
+            {
+              "bron": "Rabobank",
+              "publicatiedatum": "3 december 2026",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8MTauibSkiZUtxD5Y-fu-FxoVkylpI1gRAEfXRjNNFswV_76k8pPNB5TPj_Wngd3M7NItFvlPBvscUg-QKA_Xdb_CxT08xDFjbF50jNfQ4zqXEC-pt7YBud1fMB8PDQqWvySndedgr6yNic7Mna1e76j3k7cuiqjxrr60iUIE-9QWIyM=",
+              "inflatiemaatstaf": "HICP",
+              "prognose_2027": 3.8,
+              "prognose_2028": 2.1
+            },
+            {
+              "bron": "ING Research",
+              "publicatiedatum": "3 september 2026",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHItvQN0W4Afzn8IfyrDdhRuC2llpAhQubi7Ux_xtcoNXCWRBAOyeRjRN3P0WkdxKM1gMWWRfF7YJIeOcQaRVK0Z2HFukB6Y6EjIDLkZ94Lxmt94P7hj61IcX9CMoRegwp4UmpyXc_VUl0El0GGdXrwAms1MxxtWIF81yfvP2rnypYOvh4J9hkgcuUGdjlB8ca-p7K5LPsINA==",
+              "inflatiemaatstaf": "HICP",
+              "prognose_2027": 2.7,
+              "prognose_2028": null
+            },
+            {
+              "bron": "ABN AMRO Group Economics",
+              "publicatiedatum": "10 november 2026",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdoiaLdOe-2HkGCxx_1OlDpwMZqiemptWdPh2pGEwWUwqznnWCCrDWqm8z11ZSiFE3gTgcJJq2JG1q3lbtWlhho4ii3hMk7aJfWaiHhUCO4qvwXpEJx5K0zkY8vKNwcAYSZKE_NGZiVI78-vJszi3cg7rzA2a2vfC7baO_l_ZAm326YYP2Uut5jqlHjUtvjGxt_FqXBJASbXGeiaj21qhUIZz1GFfA",
+              "inflatiemaatstaf": "HICP",
+              "prognose_2027": 3.2,
+              "prognose_2028": null
+            }
+          ],
+          "verwachte_ontwikkeling": [
+            {
+              "bron": "CPB",
+              "periode": "2027",
+              "onderwerp": "energieprijzen",
+              "richting": "stijgend",
+              "beschrijving": "Hogere energieprijzen stuwen de prijzen op in 2027, naast stijgende zorgpremies.",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNRjRd0ltWzQCCVGzGeMYiP5QotQ_K6LbfNezb2OIediLxutBf6d4ptzrAexsNrSSBCf3Q9wo7ycWK8ZbSVQLChIsrGjtpG9h5nDgBntofkfOb8N6un2HCIn2yAh38Cuz3jA8KoNc6IfzuueHkZmgVyjdd"
+            },
+            {
+              "bron": "Rabobank",
+              "periode": "begin 2027",
+              "onderwerp": "algemeen",
+              "richting": "stijgend",
+              "beschrijving": "De inflatie stijgt naar verwachting in januari 2027 tot boven de 4 procent door doorwerking van dure energie naar voedsel en productie.",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVqR0JLittiMCYPF4ZhxNhwcvCmeExHEJjudW0gRwIABlwnVqrgxP75VgG-ZuJZoyRFOs9kz5LOMroX8slZCJWshMT2KHd2ZMPDg-MHn6QYYbSSYhotJsUCNoWupUHEbDrtmXM9xtOWm0TjNydj8wd0jWVe-cnzWTG"
+            },
+            {
+              "bron": "Rabobank",
+              "periode": "2028",
+              "onderwerp": "algemeen",
+              "richting": "dalend",
+              "beschrijving": "In 2028 daalt de inflatie naar verwachting tot 2,1%.",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHC4BpQpp2V_Eu1L-W6F1xSdPok8JXJs3BEY-3sKZ_OwTN-FWpIYuVnF8CQs36XHlAryNuuSOCuZ6d0pMM3s8lpQ5H7dkdI5pCoGN2bp8lyu8QogUzlyfbBIjZbp-px2n-mGCHNNateaMRH6XsUC5UtvQodo6_usX8TdDBDumit7a8h6MFLeDnt0BE1Mrno96K_oGaN_6XocJ7VRvWBhjVbL_qQZYySOS7ExQlzPOHm19zvdxlFFKoxQNw2aV7zTHaO"
+            },
+            {
+              "bron": "ING Research",
+              "periode": "eerste kwartaal 2027",
+              "onderwerp": "algemeen",
+              "richting": "stijgend",
+              "beschrijving": "Voor headline HICP wordt verwacht dat de inflatie in het eerste kwartaal van 2027 piekt, waarbij de inflatie richting de 4% oploopt door indirecte effecten van energie en voedsel.",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBxisgsfFjOgx6cjXJhKhsR7kDoXwFVSK8warZApquOPp3wB3JO776QzdGp4PF62RIg29D2vaJTEfnD1aMCHmJoMVzbttuPRi97o6POe5xjVg88DWDNA3Ccm2U1PXVdlbqhk70bWsyNMxCUqeA6PqIHmW43ysCZ2AihsP5NXkUpK2aBQ3vd4MHzc_7e6Mrkr1AudVqciOQOA--"
+            }
+          ]
         },
-        "toelichting": "CPB raamt een CPI-inflatie van 2,7% voor 2027 (publicatiedatum september 2026/MEV 2027). DNB raamt een HICP-inflatie van 2,9% voor 2027 en 2,3% voor 2028 (publicatiedatum 18 december 2026/Najaarsraming). Rabobank raamt een HICP-inflatie van 3,8% voor 2027 en 2,1% voor 2028 (publicatiedatum 3 december 2026/Economisch Kwartaalbericht 2026Q4). ING raamt een HICP-inflatie van 3,4% voor 2027 (publicatiedatum 19 november 2026/Outlook Nederland 2027). ABN AMRO raamt een HICP-inflatie van 3,2% voor 2027 (publicatiedatum 10 november 2026/Nederland - Veerkrachtig, maar niet immuun)."
+        "toelichting": "De opgegeven cijfers zijn afkomstig uit de meest recent gevonden macro-economische publicaties van de respectievelijke bronnen per eind 2026. Waar beschikbaar is prioriteit gegeven aan de nationale CPI (zoals bij het CPB), en anders is HICP gebruikt."
       },
       "consensus_percentage": 72.5,
       "voorspelling": [
