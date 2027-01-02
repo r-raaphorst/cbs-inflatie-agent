@@ -108,8 +108,8 @@ def haal_macro_ramingen_op():
     api_key = os.environ.get("GEMINI_API_KEY")
     client = genai.Client(api_key=api_key)
 
-prompt_pad = Path(__file__).resolve().parent / "zoekprompt.txt"
-prompt_tekst = prompt_pad.read_text(encoding="utf-8")
+    prompt_pad = Path(__file__).resolve().parent / "zoekprompt.txt"
+    prompt_tekst = prompt_pad.read_text(encoding="utf-8")
 
     response = client.models.generate_content(
         model="gemini-3.5-flash-lite",
