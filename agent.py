@@ -11,12 +11,13 @@ from pathlib import Path
 def haal_cbs_2025_op():
     url = "https://datasets.cbs.nl/odata/v1/CBS/86141NED/Observations"
     params = {
-        "\$filter": "Bestedingscategorieen eq 'T001112' and (Measure eq 'M000215' or Measure eq 'M000216' or Measure eq 'M000241' or Measure eq 'M000242' or Measure eq 'M000238' or Measure eq 'M000239')",
-        "\$select": "Perioden,Measure,Value"
+        "$filter": "Bestedingscategorieen eq 'T001112' and (Measure eq 'M000215' or Measure eq 'M000216' or Measure eq 'M000241' or Measure eq 'M000242' or Measure eq 'M000238' or Measure eq 'M000239')",
+        "$select": "Perioden,Measure,Value"
     }
     resp = requests.get(url, params=params, timeout=30)
     resp.raise_for_status()
     data = resp.json().get("value", [])
+    "@odata.nextlink"
 
     if not data:
         test_resp = requests.get(url, params={"\$top": 5}, timeout=30)
