@@ -1,0 +1,1322 @@
+{
+  "laatst_bijgewerkt": "2027-01-02",
+  "laatst_bekende_cbs_maand": "2026-11",
+  "bronnen_info": {
+    "cpb_inflatie_pct": 2.7,
+    "rabobank_inflatie_pct": 3.8,
+    "alle_bronnen": {
+      "cpb": {
+        "2027": 2.7,
+        "2028": null
+      },
+      "dnb": {
+        "2027": 2.3,
+        "2028": null
+      },
+      "rabobank": {
+        "2027": 3.8,
+        "2021": null,
+        "2028": 2.1
+      },
+      "ing": {
+        "2027": 2.7,
+        "2028": null
+      },
+      "abn_amro": {
+        "2027": 3.2,
+        "2028": null
+      },
+      "bron_details": [
+        {
+          "bron": "CPB",
+          "publicatiedatum": "15 september 2026",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNRjRd0ltWzQCCVGzGeMYiP5QotQ_K6LbfNezb2OIediLxutBf6d4ptzrAexsNrSSBCf3Q9wo7ycWK8ZbSVQLChIsrGjtpG9h5nDgBntofkfOb8N6un2HCIn2yAh38Cuz3jA8KoNc6IfzuueHkZmgVyjdd",
+          "inflatiemaatstaf": "CPI",
+          "prognose_2027": 2.7,
+          "prognose_2028": null
+        },
+        {
+          "bron": "DNB",
+          "publicatiedatum": "19 december 2025",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtB4gzMhWTI6X72Swfk1SGHrD480jUgfnl5aLD6ksmOav1F8zyfpiv2RA1q9tRcL1DJy42CYfEqS3BjAzrXztZw1bzZni7-dRJBeH2yE0BBdR_vFdCv7eJj-ETq-2BM4UB2jTLMCDf4GG_WGcr08Sx11Kx6WgbcxLjetwhOJBwcZwDBcQsSzMeU6pGMYPw-j8IjXrT2nqFhnA=",
+          "inflatiemaatstaf": "HICP",
+          "prognose_2027": 2.3,
+          "prognose_2028": null
+        },
+        {
+          "bron": "Rabobank",
+          "publicatiedatum": "3 december 2026",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8MTauibSkiZUtxD5Y-fu-FxoVkylpI1gRAEfXRjNNFswV_76k8pPNB5TPj_Wngd3M7NItFvlPBvscUg-QKA_Xdb_CxT08xDFjbF50jNfQ4zqXEC-pt7YBud1fMB8PDQqWvySndedgr6yNic7Mna1e76j3k7cuiqjxrr60iUIE-9QWIyM=",
+          "inflatiemaatstaf": "HICP",
+          "prognose_2027": 3.8,
+          "prognose_2028": 2.1
+        },
+        {
+          "bron": "ING Research",
+          "publicatiedatum": "3 september 2026",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHItvQN0W4Afzn8IfyrDdhRuC2llpAhQubi7Ux_xtcoNXCWRBAOyeRjRN3P0WkdxKM1gMWWRfF7YJIeOcQaRVK0Z2HFukB6Y6EjIDLkZ94Lxmt94P7hj61IcX9CMoRegwp4UmpyXc_VUl0El0GGdXrwAms1MxxtWIF81yfvP2rnypYOvh4J9hkgcuUGdjlB8ca-p7K5LPsINA==",
+          "inflatiemaatstaf": "HICP",
+          "prognose_2027": 2.7,
+          "prognose_2028": null
+        },
+        {
+          "bron": "ABN AMRO Group Economics",
+          "publicatiedatum": "10 november 2026",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdoiaLdOe-2HkGCxx_1OlDpwMZqiemptWdPh2pGEwWUwqznnWCCrDWqm8z11ZSiFE3gTgcJJq2JG1q3lbtWlhho4ii3hMk7aJfWaiHhUCO4qvwXpEJx5K0zkY8vKNwcAYSZKE_NGZiVI78-vJszi3cg7rzA2a2vfC7baO_l_ZAm326YYP2Uut5jqlHjUtvjGxt_FqXBJASbXGeiaj21qhUIZz1GFfA",
+          "inflatiemaatstaf": "HICP",
+          "prognose_2027": 3.2,
+          "prognose_2028": null
+        }
+      ],
+      "verwachte_ontwikkeling": [
+        {
+          "bron": "CPB",
+          "periode": "2027",
+          "onderwerp": "energieprijzen",
+          "richting": "stijgend",
+          "beschrijving": "Hogere energieprijzen stuwen de prijzen op in 2027, naast stijgende zorgpremies.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNRjRd0ltWzQCCVGzGeMYiP5QotQ_K6LbfNezb2OIediLxutBf6d4ptzrAexsNrSSBCf3Q9wo7ycWK8ZbSVQLChIsrGjtpG9h5nDgBntofkfOb8N6un2HCIn2yAh38Cuz3jA8KoNc6IfzuueHkZmgVyjdd"
+        },
+        {
+          "bron": "Rabobank",
+          "periode": "begin 2027",
+          "onderwerp": "algemeen",
+          "richting": "stijgend",
+          "beschrijving": "De inflatie stijgt naar verwachting in januari 2027 tot boven de 4 procent door doorwerking van dure energie naar voedsel en productie.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVqR0JLittiMCYPF4ZhxNhwcvCmeExHEJjudW0gRwIABlwnVqrgxP75VgG-ZuJZoyRFOs9kz5LOMroX8slZCJWshMT2KHd2ZMPDg-MHn6QYYbSSYhotJsUCNoWupUHEbDrtmXM9xtOWm0TjNydj8wd0jWVe-cnzWTG"
+        },
+        {
+          "bron": "Rabobank",
+          "periode": "2028",
+          "onderwerp": "algemeen",
+          "richting": "dalend",
+          "beschrijving": "In 2028 daalt de inflatie naar verwachting tot 2,1%.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHC4BpQpp2V_Eu1L-W6F1xSdPok8JXJs3BEY-3sKZ_OwTN-FWpIYuVnF8CQs36XHlAryNuuSOCuZ6d0pMM3s8lpQ5H7dkdI5pCoGN2bp8lyu8QogUzlyfbBIjZbp-px2n-mGCHNNateaMRH6XsUC5UtvQodo6_usX8TdDBDumit7a8h6MFLeDnt0BE1Mrno96K_oGaN_6XocJ7VRvWBhjVbL_qQZYySOS7ExQlzPOHm19zvdxlFFKoxQNw2aV7zTHaO"
+        },
+        {
+          "bron": "ING Research",
+          "periode": "eerste kwartaal 2027",
+          "onderwerp": "algemeen",
+          "richting": "stijgend",
+          "beschrijving": "Voor headline HICP wordt verwacht dat de inflatie in het eerste kwartaal van 2027 piekt, waarbij de inflatie richting de 4% oploopt door indirecte effecten van energie en voedsel.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBxisgsfFjOgx6cjXJhKhsR7kDoXwFVSK8warZApquOPp3wB3JO776QzdGp4PF62RIg29D2vaJTEfnD1aMCHmJoMVzbttuPRi97o6POe5xjVg88DWDNA3Ccm2U1PXVdlbqhk70bWsyNMxCUqeA6PqIHmW43ysCZ2AihsP5NXkUpK2aBQ3vd4MHzc_7e6Mrkr1AudVqciOQOA--"
+        }
+      ]
+    },
+    "toelichting": "De opgegeven cijfers zijn afkomstig uit de meest recent gevonden macro-economische publicaties van de respectievelijke bronnen per eind 2026. Waar beschikbaar is prioriteit gegeven aan de nationale CPI (zoals bij het CPB), en anders is HICP gebruikt."
+  },
+  "consensus_percentage": 72.5,
+  "werkelijke_cbs": [
+    {
+      "maand": "2024-11",
+      "cpi": 97.77,
+      "cpia": 97.86,
+      "cpi_mm": -0.006,
+      "cpia_mm": -0.006,
+      "cpi_jj": 0.04,
+      "cpia_jj": 0.031
+    },
+    {
+      "maand": "2024-12",
+      "cpi": 97.88,
+      "cpia": 97.97,
+      "cpi_mm": 0.001,
+      "cpia_mm": 0.001,
+      "cpi_jj": 0.041,
+      "cpia_jj": 0.031
+    },
+    {
+      "maand": "2025-01",
+      "cpi": 97.6,
+      "cpia": 97.6,
+      "cpi_mm": -0.003,
+      "cpia_mm": -0.004,
+      "cpi_jj": 0.033,
+      "cpia_jj": 0.027
+    },
+    {
+      "maand": "2025-02",
+      "cpi": 98.67,
+      "cpia": 98.68,
+      "cpi_mm": 0.011,
+      "cpia_mm": 0.011,
+      "cpi_jj": 0.037,
+      "cpia_jj": 0.031
+    },
+    {
+      "maand": "2025-03",
+      "cpi": 99.09,
+      "cpia": 99.09,
+      "cpi_mm": 0.004,
+      "cpia_mm": 0.004,
+      "cpi_jj": 0.036,
+      "cpia_jj": 0.03
+    },
+    {
+      "maand": "2025-04",
+      "cpi": 100.1,
+      "cpia": 100.1,
+      "cpi_mm": 0.01,
+      "cpia_mm": 0.01,
+      "cpi_jj": 0.04,
+      "cpia_jj": 0.034
+    },
+    {
+      "maand": "2025-05",
+      "cpi": 99.53,
+      "cpia": 99.54,
+      "cpi_mm": -0.006,
+      "cpia_mm": -0.006,
+      "cpi_jj": 0.032,
+      "cpia_jj": 0.026
+    },
+    {
+      "maand": "2025-06",
+      "cpi": 99.49,
+      "cpia": 99.49,
+      "cpi_mm": 0.0,
+      "cpia_mm": -0.001,
+      "cpi_jj": 0.03,
+      "cpia_jj": 0.028
+    },
+    {
+      "maand": "2025-07",
+      "cpi": 100.87,
+      "cpia": 100.88,
+      "cpi_mm": 0.014,
+      "cpia_mm": 0.014,
+      "cpi_jj": 0.029,
+      "cpia_jj": 0.028
+    },
+    {
+      "maand": "2025-08",
+      "cpi": 101.06,
+      "cpia": 101.07,
+      "cpi_mm": 0.002,
+      "cpia_mm": 0.002,
+      "cpi_jj": 0.028,
+      "cpia_jj": 0.027
+    },
+    {
+      "maand": "2025-09",
+      "cpi": 100.97,
+      "cpia": 100.97,
+      "cpi_mm": -0.001,
+      "cpia_mm": -0.001,
+      "cpi_jj": 0.032,
+      "cpia_jj": 0.031
+    },
+    {
+      "maand": "2025-10",
+      "cpi": 101.37,
+      "cpia": 101.37,
+      "cpi_mm": 0.004,
+      "cpia_mm": 0.004,
+      "cpi_jj": 0.031,
+      "cpia_jj": 0.03
+    },
+    {
+      "maand": "2025-11",
+      "cpi": 100.51,
+      "cpia": 100.5,
+      "cpi_mm": -0.008,
+      "cpia_mm": -0.009,
+      "cpi_jj": 0.028,
+      "cpia_jj": 0.027
+    },
+    {
+      "maand": "2025-12",
+      "cpi": 100.73,
+      "cpia": 100.72,
+      "cpi_mm": 0.002,
+      "cpia_mm": 0.002,
+      "cpi_jj": 0.029,
+      "cpia_jj": 0.028
+    },
+    {
+      "maand": "2026-01",
+      "cpi": 99.99,
+      "cpia": 99.64,
+      "cpi_mm": -0.007,
+      "cpia_mm": -0.011,
+      "cpi_jj": 0.024,
+      "cpia_jj": 0.021
+    },
+    {
+      "maand": "2026-02",
+      "cpi": 101.02,
+      "cpia": 100.66,
+      "cpi_mm": 0.01,
+      "cpia_mm": 0.01,
+      "cpi_jj": 0.024,
+      "cpia_jj": 0.02
+    },
+    {
+      "maand": "2026-03",
+      "cpi": 101.75,
+      "cpia": 101.39,
+      "cpi_mm": 0.007,
+      "cpia_mm": 0.007,
+      "cpi_jj": 0.027,
+      "cpia_jj": 0.023
+    },
+    {
+      "maand": "2026-04",
+      "cpi": 102.91,
+      "cpia": 102.52,
+      "cpi_mm": 0.011,
+      "cpia_mm": 0.011,
+      "cpi_jj": 0.028,
+      "cpia_jj": 0.024
+    },
+    {
+      "maand": "2026-05",
+      "cpi": 103.01,
+      "cpia": 102.61,
+      "cpi_mm": 0.001,
+      "cpia_mm": 0.001,
+      "cpi_jj": 0.035,
+      "cpia_jj": 0.031
+    },
+    {
+      "maand": "2026-06",
+      "cpi": 102.39,
+      "cpia": 102.0,
+      "cpi_mm": -0.006,
+      "cpia_mm": -0.006,
+      "cpi_jj": 0.029,
+      "cpia_jj": 0.025
+    },
+    {
+      "maand": "2026-07",
+      "cpi": 104.07,
+      "cpia": 103.65,
+      "cpi_mm": 0.016,
+      "cpia_mm": 0.016,
+      "cpi_jj": 0.032,
+      "cpia_jj": 0.027
+    },
+    {
+      "maand": "2026-08",
+      "cpi": 104.36,
+      "cpia": 103.94,
+      "cpi_mm": 0.003,
+      "cpia_mm": 0.003,
+      "cpi_jj": 0.033,
+      "cpia_jj": 0.028
+    },
+    {
+      "maand": "2026-09",
+      "cpi": 104.43,
+      "cpia": 104.05,
+      "cpi_mm": 0.001,
+      "cpia_mm": 0.001,
+      "cpi_jj": 0.034,
+      "cpia_jj": 0.031
+    },
+    {
+      "maand": "2026-10",
+      "cpi": 105.13,
+      "cpia": 104.74,
+      "cpi_mm": 0.007,
+      "cpia_mm": 0.007,
+      "cpi_jj": 0.037,
+      "cpia_jj": 0.033
+    },
+    {
+      "maand": "2026-11",
+      "cpi": 103.92,
+      "cpia": 103.56,
+      "cpi_mm": -0.012,
+      "cpia_mm": -0.011,
+      "cpi_jj": 0.034,
+      "cpia_jj": 0.03
+    }
+  ],
+  "backtest": [
+    {
+      "maand": "2024-11",
+      "cpi_verwacht": 98.11,
+      "cpi_ondergrens": 97.5,
+      "cpi_bovengrens": 98.72,
+      "cpia_verwacht": 98.11,
+      "cpia_ondergrens": 97.5,
+      "cpia_bovengrens": 98.73,
+      "consensus_percentage": 0.0
+    },
+    {
+      "maand": "2024-12",
+      "cpi_verwacht": 97.71,
+      "cpi_ondergrens": 97.37,
+      "cpi_bovengrens": 98.05,
+      "cpia_verwacht": 97.71,
+      "cpia_ondergrens": 97.37,
+      "cpia_bovengrens": 98.06,
+      "consensus_percentage": 0.0
+    },
+    {
+      "maand": "2025-01",
+      "cpi_verwacht": 97.94,
+      "cpi_ondergrens": 97.44,
+      "cpi_bovengrens": 98.44,
+      "cpia_verwacht": 97.95,
+      "cpia_ondergrens": 97.45,
+      "cpia_bovengrens": 98.45,
+      "consensus_percentage": 0.0
+    },
+    {
+      "maand": "2025-02",
+      "cpi_verwacht": 98.33,
+      "cpi_ondergrens": 98.15,
+      "cpi_bovengrens": 98.51,
+      "cpia_verwacht": 98.28,
+      "cpia_ondergrens": 98.1,
+      "cpia_bovengrens": 98.46,
+      "consensus_percentage": 0.0
+    },
+    {
+      "maand": "2025-03",
+      "cpi_verwacht": 99.67,
+      "cpi_ondergrens": 99.07,
+      "cpi_bovengrens": 100.26,
+      "cpia_verwacht": 99.63,
+      "cpia_ondergrens": 99.03,
+      "cpia_bovengrens": 100.23,
+      "consensus_percentage": 0.0
+    },
+    {
+      "maand": "2025-04",
+      "cpi_verwacht": 99.59,
+      "cpi_ondergrens": 99.38,
+      "cpi_bovengrens": 99.8,
+      "cpia_verwacht": 99.54,
+      "cpia_ondergrens": 99.33,
+      "cpia_bovengrens": 99.75,
+      "consensus_percentage": 0.0
+    },
+    {
+      "maand": "2025-05",
+      "cpi_verwacht": 100.25,
+      "cpi_ondergrens": 100.03,
+      "cpi_bovengrens": 100.47,
+      "cpia_verwacht": 100.2,
+      "cpia_ondergrens": 99.98,
+      "cpia_bovengrens": 100.42,
+      "consensus_percentage": 0.0
+    },
+    {
+      "maand": "2025-06",
+      "cpi_verwacht": 99.35,
+      "cpi_ondergrens": 99.12,
+      "cpi_bovengrens": 99.57,
+      "cpia_verwacht": 99.31,
+      "cpia_ondergrens": 99.08,
+      "cpia_bovengrens": 99.53,
+      "consensus_percentage": 0.0
+    },
+    {
+      "maand": "2025-07",
+      "cpi_verwacht": 99.96,
+      "cpi_ondergrens": 99.3,
+      "cpi_bovengrens": 100.63,
+      "cpia_verwacht": 99.91,
+      "cpia_ondergrens": 99.25,
+      "cpia_bovengrens": 100.58,
+      "consensus_percentage": 0.0
+    },
+    {
+      "maand": "2025-08",
+      "cpi_verwacht": 101.18,
+      "cpi_ondergrens": 100.77,
+      "cpi_bovengrens": 101.6,
+      "cpia_verwacht": 101.15,
+      "cpia_ondergrens": 100.73,
+      "cpia_bovengrens": 101.57,
+      "consensus_percentage": 0.0
+    },
+    {
+      "maand": "2025-09",
+      "cpi_verwacht": 101.54,
+      "cpi_ondergrens": 100.87,
+      "cpi_bovengrens": 102.21,
+      "cpia_verwacht": 101.51,
+      "cpia_ondergrens": 100.84,
+      "cpia_bovengrens": 102.18,
+      "consensus_percentage": 0.0
+    },
+    {
+      "maand": "2025-10",
+      "cpi_verwacht": 101.19,
+      "cpi_ondergrens": 100.81,
+      "cpi_bovengrens": 101.57,
+      "cpia_verwacht": 101.15,
+      "cpia_ondergrens": 100.77,
+      "cpia_bovengrens": 101.53,
+      "consensus_percentage": 0.0
+    },
+    {
+      "maand": "2025-11",
+      "cpi_verwacht": 101.08,
+      "cpi_ondergrens": 100.46,
+      "cpi_bovengrens": 101.7,
+      "cpia_verwacht": 101.03,
+      "cpia_ondergrens": 100.41,
+      "cpia_bovengrens": 101.66,
+      "consensus_percentage": 0.0
+    },
+    {
+      "maand": "2025-12",
+      "cpi_verwacht": 100.4,
+      "cpi_ondergrens": 100.05,
+      "cpi_bovengrens": 100.75,
+      "cpia_verwacht": 100.35,
+      "cpia_ondergrens": 100.0,
+      "cpia_bovengrens": 100.7,
+      "consensus_percentage": 0.0
+    },
+    {
+      "maand": "2026-01",
+      "cpi_verwacht": 100.71,
+      "cpi_ondergrens": 100.2,
+      "cpi_bovengrens": 101.21,
+      "cpia_verwacht": 100.65,
+      "cpia_ondergrens": 100.14,
+      "cpia_bovengrens": 101.16,
+      "consensus_percentage": 0.0
+    },
+    {
+      "maand": "2026-02",
+      "cpi_verwacht": 100.66,
+      "cpi_ondergrens": 100.46,
+      "cpi_bovengrens": 100.86,
+      "cpia_verwacht": 100.26,
+      "cpia_ondergrens": 100.06,
+      "cpia_bovengrens": 100.46,
+      "consensus_percentage": 0.0
+    },
+    {
+      "maand": "2026-03",
+      "cpi_verwacht": 101.93,
+      "cpi_ondergrens": 101.32,
+      "cpi_bovengrens": 102.54,
+      "cpia_verwacht": 101.52,
+      "cpia_ondergrens": 100.91,
+      "cpia_bovengrens": 102.12,
+      "consensus_percentage": 0.0
+    },
+    {
+      "maand": "2026-04",
+      "cpi_verwacht": 102.19,
+      "cpi_ondergrens": 101.96,
+      "cpi_bovengrens": 102.43,
+      "cpia_verwacht": 101.79,
+      "cpia_ondergrens": 101.55,
+      "cpia_bovengrens": 102.02,
+      "consensus_percentage": 0.0
+    },
+    {
+      "maand": "2026-05",
+      "cpi_verwacht": 102.94,
+      "cpi_ondergrens": 102.69,
+      "cpi_bovengrens": 103.2,
+      "cpia_verwacht": 102.5,
+      "cpia_ondergrens": 102.25,
+      "cpia_bovengrens": 102.76,
+      "consensus_percentage": 0.0
+    },
+    {
+      "maand": "2026-06",
+      "cpi_verwacht": 102.78,
+      "cpi_ondergrens": 102.54,
+      "cpi_bovengrens": 103.01,
+      "cpia_verwacht": 102.33,
+      "cpia_ondergrens": 102.09,
+      "cpia_bovengrens": 102.56,
+      "consensus_percentage": 0.0
+    },
+    {
+      "maand": "2026-07",
+      "cpi_verwacht": 102.88,
+      "cpi_ondergrens": 102.18,
+      "cpi_bovengrens": 103.58,
+      "cpia_verwacht": 102.45,
+      "cpia_ondergrens": 101.76,
+      "cpia_bovengrens": 103.15,
+      "consensus_percentage": 0.0
+    },
+    {
+      "maand": "2026-08",
+      "cpi_verwacht": 104.4,
+      "cpi_ondergrens": 103.98,
+      "cpi_bovengrens": 104.83,
+      "cpia_verwacht": 103.95,
+      "cpia_ondergrens": 103.53,
+      "cpia_bovengrens": 104.37,
+      "consensus_percentage": 0.0
+    },
+    {
+      "maand": "2026-09",
+      "cpi_verwacht": 104.86,
+      "cpi_ondergrens": 104.17,
+      "cpi_bovengrens": 105.55,
+      "cpia_verwacht": 104.41,
+      "cpia_ondergrens": 103.72,
+      "cpia_bovengrens": 105.09,
+      "consensus_percentage": 0.0
+    },
+    {
+      "maand": "2026-10",
+      "cpi_verwacht": 104.69,
+      "cpi_ondergrens": 104.3,
+      "cpi_bovengrens": 105.09,
+      "cpia_verwacht": 104.28,
+      "cpia_ondergrens": 103.89,
+      "cpia_bovengrens": 104.67,
+      "consensus_percentage": 0.0
+    },
+    {
+      "maand": "2026-11",
+      "cpi_verwacht": 104.85,
+      "cpi_ondergrens": 104.21,
+      "cpi_bovengrens": 105.49,
+      "cpia_verwacht": 104.43,
+      "cpia_ondergrens": 103.79,
+      "cpia_bovengrens": 105.07,
+      "consensus_percentage": 0.0
+    }
+  ],
+  "actuele_voorspelling": [
+    {
+      "maand": "2026-12",
+      "cpi_verwacht": 103.84,
+      "cpi_ondergrens": 103.79,
+      "cpi_bovengrens": 103.89,
+      "cpia_verwacht": 103.46,
+      "cpia_ondergrens": 103.4,
+      "cpia_bovengrens": 103.5,
+      "consensus_percentage": 72.5,
+      "cpi_werkelijk": null,
+      "cpia_werkelijk": null
+    },
+    {
+      "maand": "2027-01",
+      "cpi_verwacht": 103.82,
+      "cpi_ondergrens": 103.77,
+      "cpi_bovengrens": 103.87,
+      "cpia_verwacht": 103.41,
+      "cpia_ondergrens": 103.36,
+      "cpia_bovengrens": 103.46,
+      "consensus_percentage": 72.5,
+      "cpi_werkelijk": null,
+      "cpia_werkelijk": null
+    },
+    {
+      "maand": "2027-02",
+      "cpi_verwacht": 104.58,
+      "cpi_ondergrens": 104.53,
+      "cpi_bovengrens": 104.62,
+      "cpia_verwacht": 104.14,
+      "cpia_ondergrens": 104.09,
+      "cpia_bovengrens": 104.18,
+      "consensus_percentage": 72.5,
+      "cpi_werkelijk": null,
+      "cpia_werkelijk": null
+    },
+    {
+      "maand": "2027-03",
+      "cpi_verwacht": 105.58,
+      "cpi_ondergrens": 105.52,
+      "cpi_bovengrens": 105.62,
+      "cpia_verwacht": 105.11,
+      "cpia_ondergrens": 105.05,
+      "cpia_bovengrens": 105.15,
+      "consensus_percentage": 72.5,
+      "cpi_werkelijk": null,
+      "cpia_werkelijk": null
+    },
+    {
+      "maand": "2027-04",
+      "cpi_verwacht": 106.13,
+      "cpi_ondergrens": 106.07,
+      "cpi_bovengrens": 106.17,
+      "cpia_verwacht": 105.63,
+      "cpia_ondergrens": 105.58,
+      "cpia_bovengrens": 105.67,
+      "consensus_percentage": 72.5,
+      "cpi_werkelijk": null,
+      "cpia_werkelijk": null
+    },
+    {
+      "maand": "2027-05",
+      "cpi_verwacht": 106.22,
+      "cpi_ondergrens": 106.17,
+      "cpi_bovengrens": 106.27,
+      "cpia_verwacht": 105.7,
+      "cpia_ondergrens": 105.64,
+      "cpia_bovengrens": 105.74,
+      "consensus_percentage": 72.5,
+      "cpi_werkelijk": null,
+      "cpia_werkelijk": null
+    },
+    {
+      "maand": "2027-06",
+      "cpi_verwacht": 106.0,
+      "cpi_ondergrens": 105.94,
+      "cpi_bovengrens": 106.04,
+      "cpia_verwacht": 105.44,
+      "cpia_ondergrens": 105.39,
+      "cpia_bovengrens": 105.49,
+      "consensus_percentage": 72.5,
+      "cpi_werkelijk": null,
+      "cpia_werkelijk": null
+    },
+    {
+      "maand": "2027-07",
+      "cpi_verwacht": 106.56,
+      "cpi_ondergrens": 106.51,
+      "cpi_bovengrens": 106.61,
+      "cpia_verwacht": 105.98,
+      "cpia_ondergrens": 105.93,
+      "cpia_bovengrens": 106.03,
+      "consensus_percentage": 72.5,
+      "cpi_werkelijk": null,
+      "cpia_werkelijk": null
+    },
+    {
+      "maand": "2027-08",
+      "cpi_verwacht": 106.92,
+      "cpi_ondergrens": 106.86,
+      "cpi_bovengrens": 106.96,
+      "cpia_verwacht": 106.31,
+      "cpia_ondergrens": 106.25,
+      "cpia_bovengrens": 106.35,
+      "consensus_percentage": 72.5,
+      "cpi_werkelijk": null,
+      "cpia_werkelijk": null
+    },
+    {
+      "maand": "2027-09",
+      "cpi_verwacht": 107.43,
+      "cpi_ondergrens": 107.38,
+      "cpi_bovengrens": 107.48,
+      "cpia_verwacht": 106.79,
+      "cpia_ondergrens": 106.74,
+      "cpia_bovengrens": 106.84,
+      "consensus_percentage": 72.5,
+      "cpi_werkelijk": null,
+      "cpia_werkelijk": null
+    },
+    {
+      "maand": "2027-10",
+      "cpi_verwacht": 107.72,
+      "cpi_ondergrens": 107.67,
+      "cpi_bovengrens": 107.77,
+      "cpia_verwacht": 107.06,
+      "cpia_ondergrens": 107.0,
+      "cpia_bovengrens": 107.1,
+      "consensus_percentage": 72.5,
+      "cpi_werkelijk": null,
+      "cpia_werkelijk": null
+    },
+    {
+      "maand": "2027-11",
+      "cpi_verwacht": 107.39,
+      "cpi_ondergrens": 107.34,
+      "cpi_bovengrens": 107.44,
+      "cpia_verwacht": 106.7,
+      "cpia_ondergrens": 106.65,
+      "cpia_bovengrens": 106.75,
+      "consensus_percentage": 72.5,
+      "cpi_werkelijk": null,
+      "cpia_werkelijk": null
+    }
+  ],
+  "archief": [
+    {
+      "peildatum": "2026-12-31",
+      "bronnen": {
+        "cpb_inflatie_pct": 2.7,
+        "rabobank_inflatie_pct": 3.8,
+        "toelichting": "Het CPB raamt de CPI-jaarmutatie voor 2027 op 2,7% (gepubliceerd in september 2026 bij de MEV 2027). RaboResearch raamt in haar meest recente raming van december 2026 de inflatie (op basis van de HICP-methode) op gemiddeld 3,8% voor 2027."
+      },
+      "consensus_percentage": 72.5,
+      "voorspelling": [
+        {
+          "maand": "2026-12",
+          "cpi_verwacht": 103.84,
+          "cpi_ondergrens": 103.79,
+          "cpi_bovengrens": 103.89,
+          "cpia_verwacht": 103.46,
+          "cpia_ondergrens": 103.4,
+          "cpia_bovengrens": 103.5,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-01",
+          "cpi_verwacht": 103.82,
+          "cpi_ondergrens": 103.77,
+          "cpi_bovengrens": 103.87,
+          "cpia_verwacht": 103.41,
+          "cpia_ondergrens": 103.36,
+          "cpia_bovengrens": 103.46,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-02",
+          "cpi_verwacht": 104.58,
+          "cpi_ondergrens": 104.53,
+          "cpi_bovengrens": 104.62,
+          "cpia_verwacht": 104.14,
+          "cpia_ondergrens": 104.09,
+          "cpia_bovengrens": 104.18,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-03",
+          "cpi_verwacht": 105.58,
+          "cpi_ondergrens": 105.52,
+          "cpi_bovengrens": 105.62,
+          "cpia_verwacht": 105.11,
+          "cpia_ondergrens": 105.05,
+          "cpia_bovengrens": 105.15,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-04",
+          "cpi_verwacht": 106.13,
+          "cpi_ondergrens": 106.07,
+          "cpi_bovengrens": 106.17,
+          "cpia_verwacht": 105.63,
+          "cpia_ondergrens": 105.58,
+          "cpia_bovengrens": 105.67,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-05",
+          "cpi_verwacht": 106.22,
+          "cpi_ondergrens": 106.17,
+          "cpi_bovengrens": 106.27,
+          "cpia_verwacht": 105.7,
+          "cpia_ondergrens": 105.64,
+          "cpia_bovengrens": 105.74,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-06",
+          "cpi_verwacht": 106.0,
+          "cpi_ondergrens": 105.94,
+          "cpi_bovengrens": 106.04,
+          "cpia_verwacht": 105.44,
+          "cpia_ondergrens": 105.39,
+          "cpia_bovengrens": 105.49,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-07",
+          "cpi_verwacht": 106.56,
+          "cpi_ondergrens": 106.51,
+          "cpi_bovengrens": 106.61,
+          "cpia_verwacht": 105.98,
+          "cpia_ondergrens": 105.93,
+          "cpia_bovengrens": 106.03,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-08",
+          "cpi_verwacht": 106.92,
+          "cpi_ondergrens": 106.86,
+          "cpi_bovengrens": 106.96,
+          "cpia_verwacht": 106.31,
+          "cpia_ondergrens": 106.25,
+          "cpia_bovengrens": 106.35,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-09",
+          "cpi_verwacht": 107.43,
+          "cpi_ondergrens": 107.38,
+          "cpi_bovengrens": 107.48,
+          "cpia_verwacht": 106.79,
+          "cpia_ondergrens": 106.74,
+          "cpia_bovengrens": 106.84,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-10",
+          "cpi_verwacht": 107.72,
+          "cpi_ondergrens": 107.67,
+          "cpi_bovengrens": 107.77,
+          "cpia_verwacht": 107.06,
+          "cpia_ondergrens": 107.0,
+          "cpia_bovengrens": 107.1,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-11",
+          "cpi_verwacht": 107.39,
+          "cpi_ondergrens": 107.34,
+          "cpi_bovengrens": 107.44,
+          "cpia_verwacht": 106.7,
+          "cpia_ondergrens": 106.65,
+          "cpia_bovengrens": 106.75,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        }
+      ]
+    },
+    {
+      "peildatum": "2027-01-01",
+      "bronnen": {
+        "cpb_inflatie_pct": 2.7,
+        "rabobank_inflatie_pct": 3.8,
+        "alle_bronnen": {
+          "cpb": {
+            "2027": 2.7,
+            "2028": null
+          },
+          "dnb": {
+            "2027": 2.9,
+            "2028": 2.3
+          },
+          "rabobank": {
+            "2027": 3.8,
+            "2028": 2.1
+          },
+          "ing": {
+            "2027": null,
+            "2028": null
+          },
+          "abn_amro": {
+            "2027": null,
+            "2028": null
+          }
+        },
+        "toelichting": "CPB: 2,7% (CPI, MEV 2027, gepubliceerd 15 september 2026; voor 2028 ontbreekt een raming). DNB: 2,9% voor 2027 en 2,3% voor 2028 (beide HICP, Najaarsraming gepubliceerd 18 december 2026). Rabobank: 3,8% voor 2027 en 2,1% voor 2028 (beide HICP, Economisch Kwartaalbericht 2026 Q4 gepubliceerd 2 december 2026). ING en ABN AMRO publiceren in hun geraadpleegde recente Nederland-rapporten geen concrete jaargemiddelde inflatiecijfers voor 2027 en 2028, waardoor deze op null zijn gezet."
+      },
+      "consensus_percentage": 72.5,
+      "voorspelling": [
+        {
+          "maand": "2026-12",
+          "cpi_verwacht": 103.84,
+          "cpi_ondergrens": 103.79,
+          "cpi_bovengrens": 103.89,
+          "cpia_verwacht": 103.46,
+          "cpia_ondergrens": 103.4,
+          "cpia_bovengrens": 103.5,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-01",
+          "cpi_verwacht": 103.82,
+          "cpi_ondergrens": 103.77,
+          "cpi_bovengrens": 103.87,
+          "cpia_verwacht": 103.41,
+          "cpia_ondergrens": 103.36,
+          "cpia_bovengrens": 103.46,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-02",
+          "cpi_verwacht": 104.58,
+          "cpi_ondergrens": 104.53,
+          "cpi_bovengrens": 104.62,
+          "cpia_verwacht": 104.14,
+          "cpia_ondergrens": 104.09,
+          "cpia_bovengrens": 104.18,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-03",
+          "cpi_verwacht": 105.58,
+          "cpi_ondergrens": 105.52,
+          "cpi_bovengrens": 105.62,
+          "cpia_verwacht": 105.11,
+          "cpia_ondergrens": 105.05,
+          "cpia_bovengrens": 105.15,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-04",
+          "cpi_verwacht": 106.13,
+          "cpi_ondergrens": 106.07,
+          "cpi_bovengrens": 106.17,
+          "cpia_verwacht": 105.63,
+          "cpia_ondergrens": 105.58,
+          "cpia_bovengrens": 105.67,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-05",
+          "cpi_verwacht": 106.22,
+          "cpi_ondergrens": 106.17,
+          "cpi_bovengrens": 106.27,
+          "cpia_verwacht": 105.7,
+          "cpia_ondergrens": 105.64,
+          "cpia_bovengrens": 105.74,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-06",
+          "cpi_verwacht": 106.0,
+          "cpi_ondergrens": 105.94,
+          "cpi_bovengrens": 106.04,
+          "cpia_verwacht": 105.44,
+          "cpia_ondergrens": 105.39,
+          "cpia_bovengrens": 105.49,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-07",
+          "cpi_verwacht": 106.56,
+          "cpi_ondergrens": 106.51,
+          "cpi_bovengrens": 106.61,
+          "cpia_verwacht": 105.98,
+          "cpia_ondergrens": 105.93,
+          "cpia_bovengrens": 106.03,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-08",
+          "cpi_verwacht": 106.92,
+          "cpi_ondergrens": 106.86,
+          "cpi_bovengrens": 106.96,
+          "cpia_verwacht": 106.31,
+          "cpia_ondergrens": 106.25,
+          "cpia_bovengrens": 106.35,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-09",
+          "cpi_verwacht": 107.43,
+          "cpi_ondergrens": 107.38,
+          "cpi_bovengrens": 107.48,
+          "cpia_verwacht": 106.79,
+          "cpia_ondergrens": 106.74,
+          "cpia_bovengrens": 106.84,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-10",
+          "cpi_verwacht": 107.72,
+          "cpi_ondergrens": 107.67,
+          "cpi_bovengrens": 107.77,
+          "cpia_verwacht": 107.06,
+          "cpia_ondergrens": 107.0,
+          "cpia_bovengrens": 107.1,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-11",
+          "cpi_verwacht": 107.39,
+          "cpi_ondergrens": 107.34,
+          "cpi_bovengrens": 107.44,
+          "cpia_verwacht": 106.7,
+          "cpia_ondergrens": 106.65,
+          "cpia_bovengrens": 106.75,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        }
+      ]
+    },
+    {
+      "peildatum": "2027-01-02",
+      "bronnen": {
+        "cpb_inflatie_pct": 2.7,
+        "rabobank_inflatie_pct": 3.8,
+        "alle_bronnen": {
+          "cpb": {
+            "2027": 2.7,
+            "2028": null
+          },
+          "dnb": {
+            "2027": 2.3,
+            "2028": null
+          },
+          "rabobank": {
+            "2027": 3.8,
+            "2021": null,
+            "2028": 2.1
+          },
+          "ing": {
+            "2027": 2.7,
+            "2028": null
+          },
+          "abn_amro": {
+            "2027": 3.2,
+            "2028": null
+          },
+          "bron_details": [
+            {
+              "bron": "CPB",
+              "publicatiedatum": "15 september 2026",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNRjRd0ltWzQCCVGzGeMYiP5QotQ_K6LbfNezb2OIediLxutBf6d4ptzrAexsNrSSBCf3Q9wo7ycWK8ZbSVQLChIsrGjtpG9h5nDgBntofkfOb8N6un2HCIn2yAh38Cuz3jA8KoNc6IfzuueHkZmgVyjdd",
+              "inflatiemaatstaf": "CPI",
+              "prognose_2027": 2.7,
+              "prognose_2028": null
+            },
+            {
+              "bron": "DNB",
+              "publicatiedatum": "19 december 2025",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtB4gzMhWTI6X72Swfk1SGHrD480jUgfnl5aLD6ksmOav1F8zyfpiv2RA1q9tRcL1DJy42CYfEqS3BjAzrXztZw1bzZni7-dRJBeH2yE0BBdR_vFdCv7eJj-ETq-2BM4UB2jTLMCDf4GG_WGcr08Sx11Kx6WgbcxLjetwhOJBwcZwDBcQsSzMeU6pGMYPw-j8IjXrT2nqFhnA=",
+              "inflatiemaatstaf": "HICP",
+              "prognose_2027": 2.3,
+              "prognose_2028": null
+            },
+            {
+              "bron": "Rabobank",
+              "publicatiedatum": "3 december 2026",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8MTauibSkiZUtxD5Y-fu-FxoVkylpI1gRAEfXRjNNFswV_76k8pPNB5TPj_Wngd3M7NItFvlPBvscUg-QKA_Xdb_CxT08xDFjbF50jNfQ4zqXEC-pt7YBud1fMB8PDQqWvySndedgr6yNic7Mna1e76j3k7cuiqjxrr60iUIE-9QWIyM=",
+              "inflatiemaatstaf": "HICP",
+              "prognose_2027": 3.8,
+              "prognose_2028": 2.1
+            },
+            {
+              "bron": "ING Research",
+              "publicatiedatum": "3 september 2026",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHItvQN0W4Afzn8IfyrDdhRuC2llpAhQubi7Ux_xtcoNXCWRBAOyeRjRN3P0WkdxKM1gMWWRfF7YJIeOcQaRVK0Z2HFukB6Y6EjIDLkZ94Lxmt94P7hj61IcX9CMoRegwp4UmpyXc_VUl0El0GGdXrwAms1MxxtWIF81yfvP2rnypYOvh4J9hkgcuUGdjlB8ca-p7K5LPsINA==",
+              "inflatiemaatstaf": "HICP",
+              "prognose_2027": 2.7,
+              "prognose_2028": null
+            },
+            {
+              "bron": "ABN AMRO Group Economics",
+              "publicatiedatum": "10 november 2026",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdoiaLdOe-2HkGCxx_1OlDpwMZqiemptWdPh2pGEwWUwqznnWCCrDWqm8z11ZSiFE3gTgcJJq2JG1q3lbtWlhho4ii3hMk7aJfWaiHhUCO4qvwXpEJx5K0zkY8vKNwcAYSZKE_NGZiVI78-vJszi3cg7rzA2a2vfC7baO_l_ZAm326YYP2Uut5jqlHjUtvjGxt_FqXBJASbXGeiaj21qhUIZz1GFfA",
+              "inflatiemaatstaf": "HICP",
+              "prognose_2027": 3.2,
+              "prognose_2028": null
+            }
+          ],
+          "verwachte_ontwikkeling": [
+            {
+              "bron": "CPB",
+              "periode": "2027",
+              "onderwerp": "energieprijzen",
+              "richting": "stijgend",
+              "beschrijving": "Hogere energieprijzen stuwen de prijzen op in 2027, naast stijgende zorgpremies.",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNRjRd0ltWzQCCVGzGeMYiP5QotQ_K6LbfNezb2OIediLxutBf6d4ptzrAexsNrSSBCf3Q9wo7ycWK8ZbSVQLChIsrGjtpG9h5nDgBntofkfOb8N6un2HCIn2yAh38Cuz3jA8KoNc6IfzuueHkZmgVyjdd"
+            },
+            {
+              "bron": "Rabobank",
+              "periode": "begin 2027",
+              "onderwerp": "algemeen",
+              "richting": "stijgend",
+              "beschrijving": "De inflatie stijgt naar verwachting in januari 2027 tot boven de 4 procent door doorwerking van dure energie naar voedsel en productie.",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVqR0JLittiMCYPF4ZhxNhwcvCmeExHEJjudW0gRwIABlwnVqrgxP75VgG-ZuJZoyRFOs9kz5LOMroX8slZCJWshMT2KHd2ZMPDg-MHn6QYYbSSYhotJsUCNoWupUHEbDrtmXM9xtOWm0TjNydj8wd0jWVe-cnzWTG"
+            },
+            {
+              "bron": "Rabobank",
+              "periode": "2028",
+              "onderwerp": "algemeen",
+              "richting": "dalend",
+              "beschrijving": "In 2028 daalt de inflatie naar verwachting tot 2,1%.",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHC4BpQpp2V_Eu1L-W6F1xSdPok8JXJs3BEY-3sKZ_OwTN-FWpIYuVnF8CQs36XHlAryNuuSOCuZ6d0pMM3s8lpQ5H7dkdI5pCoGN2bp8lyu8QogUzlyfbBIjZbp-px2n-mGCHNNateaMRH6XsUC5UtvQodo6_usX8TdDBDumit7a8h6MFLeDnt0BE1Mrno96K_oGaN_6XocJ7VRvWBhjVbL_qQZYySOS7ExQlzPOHm19zvdxlFFKoxQNw2aV7zTHaO"
+            },
+            {
+              "bron": "ING Research",
+              "periode": "eerste kwartaal 2027",
+              "onderwerp": "algemeen",
+              "richting": "stijgend",
+              "beschrijving": "Voor headline HICP wordt verwacht dat de inflatie in het eerste kwartaal van 2027 piekt, waarbij de inflatie richting de 4% oploopt door indirecte effecten van energie en voedsel.",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBxisgsfFjOgx6cjXJhKhsR7kDoXwFVSK8warZApquOPp3wB3JO776QzdGp4PF62RIg29D2vaJTEfnD1aMCHmJoMVzbttuPRi97o6POe5xjVg88DWDNA3Ccm2U1PXVdlbqhk70bWsyNMxCUqeA6PqIHmW43ysCZ2AihsP5NXkUpK2aBQ3vd4MHzc_7e6Mrkr1AudVqciOQOA--"
+            }
+          ]
+        },
+        "toelichting": "De opgegeven cijfers zijn afkomstig uit de meest recent gevonden macro-economische publicaties van de respectievelijke bronnen per eind 2026. Waar beschikbaar is prioriteit gegeven aan de nationale CPI (zoals bij het CPB), en anders is HICP gebruikt."
+      },
+      "consensus_percentage": 72.5,
+      "voorspelling": [
+        {
+          "maand": "2026-12",
+          "cpi_verwacht": 103.84,
+          "cpi_ondergrens": 103.79,
+          "cpi_bovengrens": 103.89,
+          "cpia_verwacht": 103.46,
+          "cpia_ondergrens": 103.4,
+          "cpia_bovengrens": 103.5,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-01",
+          "cpi_verwacht": 103.82,
+          "cpi_ondergrens": 103.77,
+          "cpi_bovengrens": 103.87,
+          "cpia_verwacht": 103.41,
+          "cpia_ondergrens": 103.36,
+          "cpia_bovengrens": 103.46,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-02",
+          "cpi_verwacht": 104.58,
+          "cpi_ondergrens": 104.53,
+          "cpi_bovengrens": 104.62,
+          "cpia_verwacht": 104.14,
+          "cpia_ondergrens": 104.09,
+          "cpia_bovengrens": 104.18,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-03",
+          "cpi_verwacht": 105.58,
+          "cpi_ondergrens": 105.52,
+          "cpi_bovengrens": 105.62,
+          "cpia_verwacht": 105.11,
+          "cpia_ondergrens": 105.05,
+          "cpia_bovengrens": 105.15,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-04",
+          "cpi_verwacht": 106.13,
+          "cpi_ondergrens": 106.07,
+          "cpi_bovengrens": 106.17,
+          "cpia_verwacht": 105.63,
+          "cpia_ondergrens": 105.58,
+          "cpia_bovengrens": 105.67,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-05",
+          "cpi_verwacht": 106.22,
+          "cpi_ondergrens": 106.17,
+          "cpi_bovengrens": 106.27,
+          "cpia_verwacht": 105.7,
+          "cpia_ondergrens": 105.64,
+          "cpia_bovengrens": 105.74,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-06",
+          "cpi_verwacht": 106.0,
+          "cpi_ondergrens": 105.94,
+          "cpi_bovengrens": 106.04,
+          "cpia_verwacht": 105.44,
+          "cpia_ondergrens": 105.39,
+          "cpia_bovengrens": 105.49,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-07",
+          "cpi_verwacht": 106.56,
+          "cpi_ondergrens": 106.51,
+          "cpi_bovengrens": 106.61,
+          "cpia_verwacht": 105.98,
+          "cpia_ondergrens": 105.93,
+          "cpia_bovengrens": 106.03,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-08",
+          "cpi_verwacht": 106.92,
+          "cpi_ondergrens": 106.86,
+          "cpi_bovengrens": 106.96,
+          "cpia_verwacht": 106.31,
+          "cpia_ondergrens": 106.25,
+          "cpia_bovengrens": 106.35,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-09",
+          "cpi_verwacht": 107.43,
+          "cpi_ondergrens": 107.38,
+          "cpi_bovengrens": 107.48,
+          "cpia_verwacht": 106.79,
+          "cpia_ondergrens": 106.74,
+          "cpia_bovengrens": 106.84,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-10",
+          "cpi_verwacht": 107.72,
+          "cpi_ondergrens": 107.67,
+          "cpi_bovengrens": 107.77,
+          "cpia_verwacht": 107.06,
+          "cpia_ondergrens": 107.0,
+          "cpia_bovengrens": 107.1,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-11",
+          "cpi_verwacht": 107.39,
+          "cpi_ondergrens": 107.34,
+          "cpi_bovengrens": 107.44,
+          "cpia_verwacht": 106.7,
+          "cpia_ondergrens": 106.65,
+          "cpia_bovengrens": 106.75,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        }
+      ]
+    }
+  ]
+}
