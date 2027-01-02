@@ -1,5 +1,5 @@
 {
-  "laatst_bijgewerkt": "2027-01-01",
+  "laatst_bijgewerkt": "2027-01-02",
   "laatst_bekende_cbs_maand": "2026-11",
   "bronnen_info": {
     "cpb_inflatie_pct": 2.7,
@@ -18,15 +18,15 @@
         "2028": 2.1
       },
       "ing": {
-        "2027": null,
+        "2027": 3.4,
         "2028": null
       },
       "abn_amro": {
-        "2027": null,
+        "2027": 3.2,
         "2028": null
       }
     },
-    "toelichting": "CPB: 2,7% (CPI, MEV 2027, gepubliceerd 15 september 2026; voor 2028 ontbreekt een raming). DNB: 2,9% voor 2027 en 2,3% voor 2028 (beide HICP, Najaarsraming gepubliceerd 18 december 2026). Rabobank: 3,8% voor 2027 en 2,1% voor 2028 (beide HICP, Economisch Kwartaalbericht 2026 Q4 gepubliceerd 2 december 2026). ING en ABN AMRO publiceren in hun geraadpleegde recente Nederland-rapporten geen concrete jaargemiddelde inflatiecijfers voor 2027 en 2028, waardoor deze op null zijn gezet."
+    "toelichting": "CPB raamt een CPI-inflatie van 2,7% voor 2027 (publicatiedatum september 2026/MEV 2027). DNB raamt een HICP-inflatie van 2,9% voor 2027 en 2,3% voor 2028 (publicatiedatum 18 december 2026/Najaarsraming). Rabobank raamt een HICP-inflatie van 3,8% voor 2027 en 2,1% voor 2028 (publicatiedatum 3 december 2026/Economisch Kwartaalbericht 2026Q4). ING raamt een HICP-inflatie van 3,4% voor 2027 (publicatiedatum 19 november 2026/Outlook Nederland 2027). ABN AMRO raamt een HICP-inflatie van 3,2% voor 2027 (publicatiedatum 10 november 2026/Nederland - Veerkrachtig, maar niet immuun)."
   },
   "consensus_percentage": 72.5,
   "werkelijke_cbs": [
@@ -838,6 +838,183 @@
           }
         },
         "toelichting": "CPB: 2,7% (CPI, MEV 2027, gepubliceerd 15 september 2026; voor 2028 ontbreekt een raming). DNB: 2,9% voor 2027 en 2,3% voor 2028 (beide HICP, Najaarsraming gepubliceerd 18 december 2026). Rabobank: 3,8% voor 2027 en 2,1% voor 2028 (beide HICP, Economisch Kwartaalbericht 2026 Q4 gepubliceerd 2 december 2026). ING en ABN AMRO publiceren in hun geraadpleegde recente Nederland-rapporten geen concrete jaargemiddelde inflatiecijfers voor 2027 en 2028, waardoor deze op null zijn gezet."
+      },
+      "consensus_percentage": 72.5,
+      "voorspelling": [
+        {
+          "maand": "2026-12",
+          "cpi_verwacht": 103.84,
+          "cpi_ondergrens": 103.79,
+          "cpi_bovengrens": 103.89,
+          "cpia_verwacht": 103.46,
+          "cpia_ondergrens": 103.4,
+          "cpia_bovengrens": 103.5,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-01",
+          "cpi_verwacht": 103.82,
+          "cpi_ondergrens": 103.77,
+          "cpi_bovengrens": 103.87,
+          "cpia_verwacht": 103.41,
+          "cpia_ondergrens": 103.36,
+          "cpia_bovengrens": 103.46,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-02",
+          "cpi_verwacht": 104.58,
+          "cpi_ondergrens": 104.53,
+          "cpi_bovengrens": 104.62,
+          "cpia_verwacht": 104.14,
+          "cpia_ondergrens": 104.09,
+          "cpia_bovengrens": 104.18,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-03",
+          "cpi_verwacht": 105.58,
+          "cpi_ondergrens": 105.52,
+          "cpi_bovengrens": 105.62,
+          "cpia_verwacht": 105.11,
+          "cpia_ondergrens": 105.05,
+          "cpia_bovengrens": 105.15,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-04",
+          "cpi_verwacht": 106.13,
+          "cpi_ondergrens": 106.07,
+          "cpi_bovengrens": 106.17,
+          "cpia_verwacht": 105.63,
+          "cpia_ondergrens": 105.58,
+          "cpia_bovengrens": 105.67,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-05",
+          "cpi_verwacht": 106.22,
+          "cpi_ondergrens": 106.17,
+          "cpi_bovengrens": 106.27,
+          "cpia_verwacht": 105.7,
+          "cpia_ondergrens": 105.64,
+          "cpia_bovengrens": 105.74,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-06",
+          "cpi_verwacht": 106.0,
+          "cpi_ondergrens": 105.94,
+          "cpi_bovengrens": 106.04,
+          "cpia_verwacht": 105.44,
+          "cpia_ondergrens": 105.39,
+          "cpia_bovengrens": 105.49,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-07",
+          "cpi_verwacht": 106.56,
+          "cpi_ondergrens": 106.51,
+          "cpi_bovengrens": 106.61,
+          "cpia_verwacht": 105.98,
+          "cpia_ondergrens": 105.93,
+          "cpia_bovengrens": 106.03,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-08",
+          "cpi_verwacht": 106.92,
+          "cpi_ondergrens": 106.86,
+          "cpi_bovengrens": 106.96,
+          "cpia_verwacht": 106.31,
+          "cpia_ondergrens": 106.25,
+          "cpia_bovengrens": 106.35,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-09",
+          "cpi_verwacht": 107.43,
+          "cpi_ondergrens": 107.38,
+          "cpi_bovengrens": 107.48,
+          "cpia_verwacht": 106.79,
+          "cpia_ondergrens": 106.74,
+          "cpia_bovengrens": 106.84,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-10",
+          "cpi_verwacht": 107.72,
+          "cpi_ondergrens": 107.67,
+          "cpi_bovengrens": 107.77,
+          "cpia_verwacht": 107.06,
+          "cpia_ondergrens": 107.0,
+          "cpia_bovengrens": 107.1,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        },
+        {
+          "maand": "2027-11",
+          "cpi_verwacht": 107.39,
+          "cpi_ondergrens": 107.34,
+          "cpi_bovengrens": 107.44,
+          "cpia_verwacht": 106.7,
+          "cpia_ondergrens": 106.65,
+          "cpia_bovengrens": 106.75,
+          "consensus_percentage": 72.5,
+          "cpi_werkelijk": null,
+          "cpia_werkelijk": null
+        }
+      ]
+    },
+    {
+      "peildatum": "2027-01-02",
+      "bronnen": {
+        "cpb_inflatie_pct": 2.7,
+        "rabobank_inflatie_pct": 3.8,
+        "alle_bronnen": {
+          "cpb": {
+            "2027": 2.7,
+            "2028": null
+          },
+          "dnb": {
+            "2027": 2.9,
+            "2028": 2.3
+          },
+          "rabobank": {
+            "2027": 3.8,
+            "2028": 2.1
+          },
+          "ing": {
+            "2027": 3.4,
+            "2028": null
+          },
+          "abn_amro": {
+            "2027": 3.2,
+            "2028": null
+          }
+        },
+        "toelichting": "CPB raamt een CPI-inflatie van 2,7% voor 2027 (publicatiedatum september 2026/MEV 2027). DNB raamt een HICP-inflatie van 2,9% voor 2027 en 2,3% voor 2028 (publicatiedatum 18 december 2026/Najaarsraming). Rabobank raamt een HICP-inflatie van 3,8% voor 2027 en 2,1% voor 2028 (publicatiedatum 3 december 2026/Economisch Kwartaalbericht 2026Q4). ING raamt een HICP-inflatie van 3,4% voor 2027 (publicatiedatum 19 november 2026/Outlook Nederland 2027). ABN AMRO raamt een HICP-inflatie van 3,2% voor 2027 (publicatiedatum 10 november 2026/Nederland - Veerkrachtig, maar niet immuun)."
       },
       "consensus_percentage": 72.5,
       "voorspelling": [
